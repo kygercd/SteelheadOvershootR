@@ -1,0 +1,5 @@
+# Lower compile memory further: no debug symbols and -O1 (later flag overrides R's -O2).
+# Same model; sampling is somewhat slower. Used when <3.2 GB RAM is free.
+CXXFLAGS += -g0 -O1
+CXX14FLAGS += -g0 -O1
+CXX17FLAGS += -g0 -O1

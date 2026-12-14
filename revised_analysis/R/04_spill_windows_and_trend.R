@@ -16,8 +16,10 @@
 suppressMessages({library(brms); library(tidyverse); library(lubridate); library(posterior)})
 set.seed(42)
 setwd(Sys.getenv("OVERSHOOT_ROOT", "."))  # run from the repository root
-# Usage: Rscript revised_analysis/R/04_spill_windows_and_trend.R [analysis_csv] [label]
-#   Default: corrected data set, label "corrected".
+# Usage: Rscript revised_analysis/R/04_spill_windows_and_trend.R [analysis_csv] [label] [first_spill_year]
+#   Default: corrected data set, label "corrected", all spill years.
+#   Years with full downstream array coverage (step 8):
+#     ... revised_analysis/data/analysis_fish_corrected.csv corrected_from2010 2010
 #   Original data set: ... analysis_fish_with_harvest_R.csv original
 #   (the committed "original" results were run before the January-March spring
 #   models were added to the script, so they hold the fall windows and B1-B4 only).
@@ -26,10 +28,12 @@ setwd(Sys.getenv("OVERSHOOT_ROOT", "."))  # run from the repository root
 args <- commandArgs(trailingOnly = TRUE)
 in_csv <- if (length(args) >= 1) args[1] else "revised_analysis/data/analysis_fish_corrected.csv"
 label  <- paste0("_", if (length(args) >= 2) args[2] else "corrected")
+first_year <- if (length(args) >= 3) as.integer(args[3]) else -Inf
 out_dir <- "revised_analysis/results"; dir.create(out_dir, showWarnings = FALSE)
 
 # ---------------------------------------------------------------- data ------
 fish <- read_csv(in_csv, show_col_types = FALSE) %>%
+  filter(SpillYear >= first_year) %>%
   mutate(SpillYearFactor = factor(SpillYear),
          Hatchery    = as.integer(`Rear Type Code` == "H"),
          HarvestOpen = as.integer(Harvest_Status == "Open"))
