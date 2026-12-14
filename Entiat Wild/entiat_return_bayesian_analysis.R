@@ -57,7 +57,7 @@ cat("======================================================================\n\n"
 
 # Set working directory to the Entiat Wild subfolder
 # All outputs save here; parent-directory files accessed via "../"
-setwd("/home/chas/SteelheadOvershootR/Entiat Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Entiat Wild"))
 
 # =============================================================================
 # SITE CLASSIFICATION CONSTANTS

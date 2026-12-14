@@ -64,7 +64,7 @@ library(tidybayes)
 
 set.seed(42)
 
-setwd("/home/chas/SteelheadOvershootR/Entiat Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Entiat Wild"))
 
 cat("======================================================================\n")
 cat("DETECTION-CORRECTED RETURN ANALYSIS: WILD ENTIAT STEELHEAD\n")

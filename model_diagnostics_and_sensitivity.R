@@ -31,7 +31,7 @@ library(loo)
 
 set.seed(42)
 
-setwd("/home/chas/SteelheadOvershootR")
+setwd(Sys.getenv("OVERSHOOT_ROOT", "."))  # run from the repository root
 
 cat("======================================================================\n")
 cat("BAYESIAN MODEL DIAGNOSTICS\n")

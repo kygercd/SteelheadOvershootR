@@ -7,7 +7,7 @@
 library(officer)
 library(magrittr)
 
-setwd("/home/chas/SteelheadOvershootR/Entiat Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Entiat Wild"))
 
 # =============================================================================
 # HELPER FUNCTIONS
@@ -419,7 +419,7 @@ doc <- spacer(doc)
 # Footer note
 doc <- body_add_fpar(doc,
   fpar(ftext(paste0(
-    "All files located in /home/chas/SteelheadOvershootR/Entiat Wild/  \u2022  ",
+    "All files located in Entiat Wild/  \u2022  ",
     "Analysis performed in R using brms, mgcv, tidyverse, officer  \u2022  April 2026"),
     prop = fp_text(font.size = 9, color = "#666666"))))
 

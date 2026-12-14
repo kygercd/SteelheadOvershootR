@@ -54,7 +54,7 @@ Where:
 
 ### `all_overshoot_fish_2001_2025.csv`
 
-Primary detection records for 9,688 steelhead that overshot their natal tributaries and were detected at Wells Dam (2001-2025).
+One row per Wenatchee or Entiat steelhead detected at Wells Dam (1,530 fish, spill years 2001-2025). Built from the raw PTAGIS export by `R/original/02_build_overshoot_fish.R`. The original PTAGIS query omitted fish released in the Chiwawa River; see `revised_analysis/` for the corrected list.
 
 | Column | Description |
 |--------|-------------|
@@ -93,7 +93,7 @@ The harvest closure period (2016-2023) eliminated directed harvest of hatchery s
 
 ### `merged_spill_2000_2024.csv`
 
-Hourly spill discharge records at Wells Dam (2000-2024).
+Hourly spill, flow and temperature records at Wells Dam (DART station WELW, 2000-2024). Built from the raw DART files by `R/original/01_build_merged_spill.R`.
 
 | Column | Description |
 |--------|-------------|
@@ -128,8 +128,45 @@ This file contains corrected classifications, notably assigning NAU (Upper Nason
 
 ## Running the Analysis
 
+All scripts are R and are run from the repository root (or set the environment
+variable `OVERSHOOT_ROOT` to the repository path). Required packages: `brms`,
+`tidyverse`, `lubridate`, `posterior`, `bayesplot`, `patchwork`, `tidybayes`,
+`bayestestR`.
+
+### Original analysis (draft manuscript, July 2026)
+
+| Step | Script | Reads | Writes |
+|:--|:--|:--|:--|
+| 1 | `R/original/01_build_merged_spill.R` | `data/raw/original/WellsSpill1999-2009.csv.gz`, `WellsSpill1998-2025.csv.gz` | `merged_spill_2000_2024.csv` |
+| 2 | `R/original/02_build_overshoot_fish.R` | `data/raw/original/SteelheadOvershoots2000-2025.csv.gz`, `Sites.csv` | `all_overshoot_fish_2001_2025.csv` |
+| 3 | `run_full_hierarchical_analysis_with_harvest.R` | step 1-2 outputs, `OvershootRearType.csv`, `Harvest_Open_Closed.csv`, `site_classifications.csv`, `SteelheadOvershootCensoredTags.csv` | manuscript results (below) |
+| - | `sensitivity_exclude_sparse_years.R`, `model_diagnostics_and_sensitivity.R`, `spill_variability_analysis.R` | as step 3 | sensitivity and diagnostic outputs |
+| - | `Wild/multinomial_wild_fish_analysis.R` | as step 3 | original wild-fish multinomial model |
+
+Steps 1 and 2 are R versions of the Python data-build steps used in January 2026
+(`full_analysis_2000_2024.py`). Step 2 reproduces `all_overshoot_fish_2001_2025.csv`
+byte for byte; step 1 reproduces every value of `merged_spill_2000_2024.csv` (the
+committed file differs only in number formatting, e.g. `58.0` vs `58`).
+
 ```r
 source("run_full_hierarchical_analysis_with_harvest.R")
 ```
 
-Or open in RStudio and run interactively. Stan compilation occurs on the first model fit and is cached for subsequent runs.
+Stan compilation occurs on the first model fit and is cached for subsequent runs.
+
+### Revised analysis (December 2026)
+
+See `revised_analysis/README.md`. It corrects the fish list (fish released in the
+Chiwawa River were missing from the original PTAGIS query), assigns fates from
+complete tag histories, refits the models with alternative fall spill windows and
+a hatchery time-trend check, summarizes fallback timing, compares natal return of
+overshoot and non-overshoot fish, and refits the wild-fish multinomial model.
+
+### Raw data
+
+`data/raw/original/` and `data/raw/revised/` hold the PTAGIS and DART source files
+(gzipped; R reads them directly). PTAGIS Advanced Reporting queries:
+`SteelheadOvershoots2000-2025` (release subbasin Wenatchee or Entiat, tags detected
+at Wells Dam), `Overshoot Steel Interrogation Summary` (steelhead, release subbasin
+Wenatchee or Upper Columbia-Entiat, observations 2004-06-01 to 2025-12-31), and
+Complete Tag History reports for the added tags (`cth_*.csv.gz`).

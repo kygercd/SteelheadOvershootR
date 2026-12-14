@@ -34,7 +34,7 @@ suppressPackageStartupMessages({
   library(purrr)
 })
 
-setwd("/home/chas/SteelheadOvershootR/Entiat Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Entiat Wild"))
 
 MCMC_ITER   <- 4500
 MCMC_WARMUP <- 1500
@@ -47,7 +47,7 @@ load("entiat_reclassified_strict_models.RData")   # fish_r, fit_s1r, fit_s2r
 load("entiat_cleaned_strict_models.RData")        # fit_s1c, fit_s2c for comparison
 
 # ── Load directionality classifications ────────────────────────────────────────
-dir_df <- read_csv("~/ptagis_data/enl_directionality_ga_enl_only_29fish.csv",
+dir_df <- read_csv("enl_directionality_ga_enl_only_29fish.csv",
                    show_col_types = FALSE) |>
   select(TagCode, direction_class, n_obs)
 

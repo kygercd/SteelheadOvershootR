@@ -1,0 +1,9 @@
+Population,Origin,Group,k,n,pct,lo95,hi95
+Entiat,Wild,No overshoot,195,220,88.6,83.8,92.2
+Entiat,Wild,Wells overshoot,118,182,64.8,57.7,71.4
+Wenatchee,Hatchery,No overshoot,739,1454,50.8,48.3,53.4
+Wenatchee,Hatchery,Rocky Reach overshoot only,221,703,31.4,28.1,35
+Wenatchee,Hatchery,Wells overshoot,148,1669,8.9,7.6,10.3
+Wenatchee,Wild,No overshoot,278,310,89.7,85.8,92.6
+Wenatchee,Wild,Rocky Reach overshoot only,12,15,80,54.8,93
+Wenatchee,Wild,Wells overshoot,11,24,45.8,27.9,64.9

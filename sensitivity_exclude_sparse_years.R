@@ -12,7 +12,7 @@ library(tidyverse)
 library(posterior)
 
 set.seed(42)
-setwd("/home/chas/SteelheadOvershootR")
+setwd(Sys.getenv("OVERSHOOT_ROOT", "."))  # run from the repository root
 
 cat("======================================================================\n")
 cat("SENSITIVITY ANALYSIS: EXCLUDING 2022-2024 (SPARSE n=1 YEARS)\n")
