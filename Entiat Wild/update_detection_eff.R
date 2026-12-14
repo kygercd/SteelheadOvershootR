@@ -11,7 +11,7 @@ library(tidyverse)
 library(lubridate)
 library(brms)
 
-setwd("/home/chas/SteelheadOvershootR/Entiat Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Entiat Wild"))
 
 load("gateway_bayesian_models.RData")
 

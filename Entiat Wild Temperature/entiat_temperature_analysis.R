@@ -38,7 +38,7 @@ suppressPackageStartupMessages({
   library(brms)
 })
 
-setwd("/home/chas/SteelheadOvershootR/Entiat Wild Temperature")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Entiat Wild Temperature"))
 
 MCMC_ITER       <- 4500
 MCMC_WARMUP     <- 1500

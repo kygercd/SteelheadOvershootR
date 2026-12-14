@@ -1,0 +1,188 @@
+==============================================================================
+PART 1. FIRST DETECTION BELOW WELLS DAM AFTER FIRST WELLS DETECTION
+Fish last detected downstream in the analysis set analysis_fish_corrected.csv (n = 454)
+==============================================================================
+Downstream detection time found: 452 of 454; flagged as possibly later than true first detection (hidden): 43
+
+Month of first below-Wells detection, all downstream fish (n = 452)
+  Aug:   10  (  2.2%)  cumulative   2.2%
+  Sep:    9  (  2.0%)  cumulative   4.2%
+  Oct:   37  (  8.2%)  cumulative  12.4%
+  Nov:   25  (  5.5%)  cumulative  17.9%
+  Dec:    2  (  0.4%)  cumulative  18.4%
+  Jan:    2  (  0.4%)  cumulative  18.8%
+  Feb:    7  (  1.5%)  cumulative  20.4%
+  Mar:   75  ( 16.6%)  cumulative  36.9%
+  Apr:  172  ( 38.1%)  cumulative  75.0%
+  May:   97  ( 21.5%)  cumulative  96.5%
+  Jun:    5  (  1.1%)  cumulative  97.6%
+  Jul:   11  (  2.4%)  cumulative 100.0%
+
+Same, excluding flagged (hidden) fish (n = 409)
+  Aug:    9  (  2.2%)  cumulative   2.2%
+  Sep:    9  (  2.2%)  cumulative   4.4%
+  Oct:   35  (  8.6%)  cumulative  13.0%
+  Nov:   18  (  4.4%)  cumulative  17.4%
+  Dec:    2  (  0.5%)  cumulative  17.8%
+  Jan:    2  (  0.5%)  cumulative  18.3%
+  Feb:    6  (  1.5%)  cumulative  19.8%
+  Mar:   67  ( 16.4%)  cumulative  36.2%
+  Apr:  156  ( 38.1%)  cumulative  74.3%
+  May:   90  ( 22.0%)  cumulative  96.3%
+  Jun:    5  (  1.2%)  cumulative  97.6%
+  Jul:   10  (  2.4%)  cumulative 100.0%
+
+Entiat Wild (n = 125)
+  Aug:    2  (  1.6%)  cumulative   1.6%
+  Sep:    3  (  2.4%)  cumulative   4.0%
+  Oct:    6  (  4.8%)  cumulative   8.8%
+  Nov:    3  (  2.4%)  cumulative  11.2%
+  Dec:    1  (  0.8%)  cumulative  12.0%
+  Jan:    0  (  0.0%)  cumulative  12.0%
+  Feb:    3  (  2.4%)  cumulative  14.4%
+  Mar:   43  ( 34.4%)  cumulative  48.8%
+  Apr:   48  ( 38.4%)  cumulative  87.2%
+  May:   13  ( 10.4%)  cumulative  97.6%
+  Jun:    3  (  2.4%)  cumulative 100.0%
+  Jul:    0  (  0.0%)  cumulative 100.0%
+
+Wenatchee Hatchery (n = 311)
+  Aug:    8  (  2.6%)  cumulative   2.6%
+  Sep:    3  (  1.0%)  cumulative   3.5%
+  Oct:   29  (  9.3%)  cumulative  12.9%
+  Nov:   21  (  6.8%)  cumulative  19.6%
+  Dec:    1  (  0.3%)  cumulative  19.9%
+  Jan:    2  (  0.6%)  cumulative  20.6%
+  Feb:    4  (  1.3%)  cumulative  21.9%
+  Mar:   30  (  9.6%)  cumulative  31.5%
+  Apr:  123  ( 39.5%)  cumulative  71.1%
+  May:   80  ( 25.7%)  cumulative  96.8%
+  Jun:    2  (  0.6%)  cumulative  97.4%
+  Jul:    8  (  2.6%)  cumulative 100.0%
+
+Wenatchee Wild (n = 16)
+  Aug:    0  (  0.0%)  cumulative   0.0%
+  Sep:    3  ( 18.8%)  cumulative  18.8%
+  Oct:    2  ( 12.5%)  cumulative  31.2%
+  Nov:    1  (  6.2%)  cumulative  37.5%
+  Dec:    0  (  0.0%)  cumulative  37.5%
+  Jan:    0  (  0.0%)  cumulative  37.5%
+  Feb:    0  (  0.0%)  cumulative  37.5%
+  Mar:    2  ( 12.5%)  cumulative  50.0%
+  Apr:    1  (  6.2%)  cumulative  56.2%
+  May:    4  ( 25.0%)  cumulative  81.2%
+  Jun:    0  (  0.0%)  cumulative  81.2%
+  Jul:    3  ( 18.8%)  cumulative 100.0%
+
+Harvest Closed (n = 58)
+  Aug:    1  (  1.7%)  cumulative   1.7%
+  Sep:    4  (  6.9%)  cumulative   8.6%
+  Oct:    4  (  6.9%)  cumulative  15.5%
+  Nov:    2  (  3.4%)  cumulative  19.0%
+  Dec:    0  (  0.0%)  cumulative  19.0%
+  Jan:    2  (  3.4%)  cumulative  22.4%
+  Feb:    1  (  1.7%)  cumulative  24.1%
+  Mar:   15  ( 25.9%)  cumulative  50.0%
+  Apr:   23  ( 39.7%)  cumulative  89.7%
+  May:    5  (  8.6%)  cumulative  98.3%
+  Jun:    0  (  0.0%)  cumulative  98.3%
+  Jul:    1  (  1.7%)  cumulative 100.0%
+
+Harvest Open (n = 394)
+  Aug:    9  (  2.3%)  cumulative   2.3%
+  Sep:    5  (  1.3%)  cumulative   3.6%
+  Oct:   33  (  8.4%)  cumulative  11.9%
+  Nov:   23  (  5.8%)  cumulative  17.8%
+  Dec:    2  (  0.5%)  cumulative  18.3%
+  Jan:    0  (  0.0%)  cumulative  18.3%
+  Feb:    6  (  1.5%)  cumulative  19.8%
+  Mar:   60  ( 15.2%)  cumulative  35.0%
+  Apr:  149  ( 37.8%)  cumulative  72.8%
+  May:   92  ( 23.4%)  cumulative  96.2%
+  Jun:    5  (  1.3%)  cumulative  97.5%
+  Jul:   10  (  2.5%)  cumulative 100.0%
+
+Sep-Nov share of first below-Wells detections:
+  All                     71/452 =  15.7% (95% CI 12.6-19.3)
+  Entiat Wild             12/125 =   9.6% (95% CI 5.6-16.0)
+  Wenatchee Hatchery      53/311 =  17.0% (95% CI 13.3-21.6)
+  Wenatchee Wild           6/ 16 =  37.5% (95% CI 18.5-61.4)
+
+Site group of first below-Wells detection:
+     Basin   Origin Entiat basin Other below-Wells site Rocky Reach (RRJ/RRF) Wells bypass (WEJ) No detection date Wenatchee basin
+    Entiat     Wild          108                      2                    10                  5                 0               0
+ Wenatchee Hatchery           34                     20                   150                  8                 2              99
+ Wenatchee     Wild            3                      1                     3                  1                 0               8
+
+Days from first Wells detection to first below-Wells detection (median [IQR]):
+  All                    203 [134-229]
+  Entiat Wild            207 [179-228]
+  Wenatchee Hatchery     203 [110-230]
+  Wenatchee Wild         39 [20-161]
+
+First detection restricted to nearest dams (WEJ, RRJ, RRF) only - month:
+
+Nearest-dam first detections (n = 177)
+  Aug:    4  (  2.3%)  cumulative   2.3%
+  Sep:    3  (  1.7%)  cumulative   4.0%
+  Oct:    4  (  2.3%)  cumulative   6.2%
+  Nov:    6  (  3.4%)  cumulative   9.6%
+  Dec:    0  (  0.0%)  cumulative   9.6%
+  Jan:    2  (  1.1%)  cumulative  10.7%
+  Feb:    0  (  0.0%)  cumulative  10.7%
+  Mar:   10  (  5.6%)  cumulative  16.4%
+  Apr:   82  ( 46.3%)  cumulative  62.7%
+  May:   61  ( 34.5%)  cumulative  97.2%
+  Jun:    3  (  1.7%)  cumulative  98.9%
+  Jul:    2  (  1.1%)  cumulative 100.0%
+
+==============================================================================
+PART 2. NATAL RETURN OF WELLS OVERSHOOT VS NON-OVERSHOOT STEELHEAD
+==============================================================================
+Cohort: adults first detected at PRA/RIA, spill years 2005-2024, natal release sites only: n = 4,577
+Flagged hidden (natal detection status unknowable): 0
+
+Wells overshoot rate by population and origin:
+ Population   Origin    k    n  pct lo95 hi95
+     Entiat     Wild  182  402 45.3 40.5 50.2
+  Wenatchee Hatchery 1669 3826 43.6 42.1 45.2
+  Wenatchee     Wild   24  349  6.9  4.7 10.0
+
+Natal-subbasin detection by population, origin and overshoot group:
+ Population   Origin                      Group   k    n  pct lo95 hi95
+     Entiat     Wild               No overshoot 195  220 88.6 83.8 92.2
+     Entiat     Wild            Wells overshoot 118  182 64.8 57.7 71.4
+  Wenatchee Hatchery               No overshoot 739 1454 50.8 48.3 53.4
+  Wenatchee Hatchery Rocky Reach overshoot only 221  703 31.4 28.1 35.0
+  Wenatchee Hatchery            Wells overshoot 148 1669  8.9  7.6 10.3
+  Wenatchee     Wild               No overshoot 278  310 89.7 85.8 92.6
+  Wenatchee     Wild Rocky Reach overshoot only  12   15 80.0 54.8 93.0
+  Wenatchee     Wild            Wells overshoot  11   24 45.8 27.9 64.9
+
+Same, excluding flagged (hidden) fish:
+ Population   Origin                      Group   k    n  pct lo95 hi95
+     Entiat     Wild               No overshoot 195  220 88.6 83.8 92.2
+     Entiat     Wild            Wells overshoot 118  182 64.8 57.7 71.4
+  Wenatchee Hatchery               No overshoot 739 1454 50.8 48.3 53.4
+  Wenatchee Hatchery Rocky Reach overshoot only 221  703 31.4 28.1 35.0
+  Wenatchee Hatchery            Wells overshoot 148 1669  8.9  7.6 10.3
+  Wenatchee     Wild               No overshoot 278  310 89.7 85.8 92.6
+  Wenatchee     Wild Rocky Reach overshoot only  12   15 80.0 54.8 93.0
+  Wenatchee     Wild            Wells overshoot  11   24 45.8 27.9 64.9
+
+Natal-subbasin detection by harvest status (by origin and group):
+   Origin                      Group Harvest   k    n   pct lo95  hi95
+ Hatchery               No overshoot  Closed 120  124  96.8 92.0  98.7
+ Hatchery               No overshoot    Open 619 1330  46.5 43.9  49.2
+ Hatchery Rocky Reach overshoot only  Closed   8   12  66.7 39.1  86.2
+ Hatchery Rocky Reach overshoot only    Open 213  691  30.8 27.5  34.4
+ Hatchery            Wells overshoot  Closed  14   51  27.5 17.1  40.9
+ Hatchery            Wells overshoot    Open 134 1618   8.3  7.0   9.7
+     Wild               No overshoot  Closed  85   94  90.4 82.8  94.9
+     Wild               No overshoot    Open 388  436  89.0 85.7  91.6
+     Wild Rocky Reach overshoot only  Closed   3    3 100.0 43.8 100.0
+     Wild Rocky Reach overshoot only    Open   9   12  75.0 46.8  91.1
+     Wild            Wells overshoot  Closed  30   44  68.2 53.4  80.0
+     Wild            Wells overshoot    Open  99  162  61.1 53.4  68.3
+
+Min et al. (2025) natal detection, non-overshoot natural-origin: Entiat 0.95, Wenatchee 0.98

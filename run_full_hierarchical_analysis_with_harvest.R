@@ -49,7 +49,7 @@ cat("======================================================================\n\n"
 cat("--- Loading Data ---\n")
 
 # Set working directory
-setwd("/home/chas/SteelheadOvershootR")
+setwd(Sys.getenv("OVERSHOOT_ROOT", "."))  # run from the repository root
 
 # Load overshoot fish data
 overshoot_df <- read_csv("all_overshoot_fish_2001_2025.csv", show_col_types = FALSE)

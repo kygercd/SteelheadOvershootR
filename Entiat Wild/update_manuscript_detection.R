@@ -6,7 +6,7 @@
 
 library(officer)
 
-setwd("/home/chas/SteelheadOvershootR/Entiat Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Entiat Wild"))
 
 doc <- read_docx("Entiat_Wild_Steelhead_Wells_Overshoot_Manuscript.docx")
 

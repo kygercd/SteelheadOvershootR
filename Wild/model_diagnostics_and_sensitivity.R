@@ -31,7 +31,7 @@ library(loo)
 
 set.seed(42)
 
-setwd("/home/chas/SteelheadOvershootR/Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Wild"))
 
 cat("======================================================================\n")
 cat("BAYESIAN MODEL DIAGNOSTICS - WILD FISH MULTINOMIAL\n")

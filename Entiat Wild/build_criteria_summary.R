@@ -14,7 +14,7 @@ suppressPackageStartupMessages({
   library(dplyr); library(readr); library(lubridate)
 })
 
-setwd("/home/chas/SteelheadOvershootR/Entiat Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Entiat Wild"))
 
 load("entiat_cleaned_strict_models.RData")    # fish_clean, fit_s1c
 load("entiat_reclassified_strict_models.RData") # fish_r
@@ -71,7 +71,7 @@ entiat_detail <- lapply(fish_clean$TagCode, function(tc) {
 }) |> bind_rows()
 
 # ── Load directionality ────────────────────────────────────────────────────────
-dir_df <- read_csv("~/ptagis_data/enl_directionality_ga_enl_only_29fish.csv",
+dir_df <- read_csv("enl_directionality_ga_enl_only_29fish.csv",
                    show_col_types = FALSE) |>
   select(TagCode, direction_class, n_obs_enl = n_obs)
 

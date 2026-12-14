@@ -47,7 +47,7 @@ cat("======================================================================\n\n"
 cat("--- Loading Data ---\n")
 
 # Set working directory to parent folder with data files
-setwd("/home/chas/SteelheadOvershootR")
+setwd(Sys.getenv("OVERSHOOT_ROOT", "."))  # run from the repository root
 
 # Load overshoot fish data
 overshoot_df <- read_csv("all_overshoot_fish_2001_2025.csv", show_col_types = FALSE)
@@ -245,7 +245,7 @@ cat("\n--- Year Summary ---\n")
 print(year_summary)
 
 # Change to Wild directory for outputs
-setwd("/home/chas/SteelheadOvershootR/Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Wild"))
 
 # Save year summary
 write_csv(year_summary, "wild_fish_year_summary.csv")

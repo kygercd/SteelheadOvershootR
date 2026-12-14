@@ -1,0 +1,59 @@
+Original fish-list tags: 1530; found in report: 1530
+FirstWellsDate match (<=1 min): 1530 of 1530
+SpillYear match: 1530 of 1530
+LastDetectionSite match: 1502 of 1530 (the report has detections only; recaptures/recoveries are added in step 2)
+Fate match (original Fate field): 1518 of 1530
+
+New natal-release fish detected at Wells (not in the original fish list): 412
+# A tibble: 8 × 3
+  ReleaseSite                                                     RearType     n
+  <chr>                                                           <chr>    <int>
+1 CHIWAR - Chiwawa River                                          H          382
+2 CHIWAR - Chiwawa River                                          W            2
+3 CHIWAT - Chiwawa River Trap, 0.5 km below CHIP acclimation pond W            5
+4 ENTRTP - Entiat River Rotary Screw Trap                         W           11
+5 NASONC - Nason Creek (tributary to Wenatchee River)             H            1
+6 TILLIC - Tillicum Creek, tributary to Mad River                 W            1
+7 WENA4T - Lower Wenatchee trap, 2.8km below Mission Creek        W            1
+8 WENATR - Wenatchee River                                        H            9
+
+New fish by spill year:
+   SpillYear  n
+1       2005 84
+2       2006 59
+3       2007 28
+4       2008 19
+5       2009 25
+6       2010 42
+7       2011 12
+8       2012 22
+9       2013 27
+10      2014 15
+11      2015  2
+12      2016  8
+13      2017  1
+14      2019  2
+15      2020  4
+16      2021 20
+17      2023  3
+18      2024  2
+19      2025  5
+20      2026 32
+
+New fish fate x rear type:
+            
+               H   W
+  Above       28   0
+  At Wells   293  11
+  Downstream  71   9
+Censoring candidates among new fish (resolved with tag histories in step 2): 25
+
+Sites added to site classifications: 5
+# A tibble: 5 × 3
+  Site                                Zone  Fish_Count
+  <chr>                               <chr>      <int>
+1 MC1 - McNary Oregon Shore Ladder    Below          1
+2 CHU - Upper Chiwawa River           Below          6
+3 CWT - Chiwawa River Weir Trap Array Below          1
+4 CJH - Chief Joseph Hatchery Ladder  Above          2
+5 RIA - Rock Island Adult             Below          1

@@ -1,0 +1,4 @@
+# Lower compile memory for Stan models: drop debug symbols (-g0). Code generation (-O2) unchanged.
+CXXFLAGS += -g0
+CXX14FLAGS += -g0
+CXX17FLAGS += -g0

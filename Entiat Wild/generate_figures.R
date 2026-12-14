@@ -8,7 +8,7 @@ suppressPackageStartupMessages({
   library(patchwork)
 })
 
-setwd("/home/chas/SteelheadOvershootR/Entiat Wild")
+setwd(file.path(Sys.getenv("OVERSHOOT_ROOT", "."), "Entiat Wild"))
 
 load("entiat_bayesian_models.RData")
 load("entiat_season_interaction_models.RData")

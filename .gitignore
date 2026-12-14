@@ -11,3 +11,11 @@
 # OS files
 .DS_Store
 Thumbs.db
+
+# Review correspondence and internal working documents (not for the public repo)
+WDFW_response/
+2026_DPUD Overshoot Analysis Draft Manuscript_WDFW comments.docx
+Steelhead_Overshoot_Wells_Dam Draft*.pdf
+
+# Model checkpoints written by the revised analysis
+revised_analysis/results/checkpoints_*/

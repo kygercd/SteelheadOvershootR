@@ -1,0 +1,51 @@
+Model,Term,Mean,Lower95,Upper95,P_gt0,OR,Rhat,Divergent
+All fish,AfterSummerHours,0.052,-0.174,0.307,0.655,1.053,1.001,0
+All fish,AfterSummerHours | Harvest,-2.275,-2.699,-1.854,0,0.103,1,0
+Wild only,AfterSummerHours,0.041,-0.34,0.473,0.564,1.041,1.001,0
+All fish,AfterSummerDays,-0.04,-0.296,0.258,0.36,0.96,1.001,0
+All fish,AfterSummerDays | Harvest,-2.313,-2.741,-1.887,0,0.099,1,0
+Wild only,AfterSummerDays,-0.064,-0.44,0.322,0.367,0.938,1,0
+All fish,AfterSummerTotalSpill,-0.071,-0.327,0.2,0.281,0.931,1.001,0
+All fish,AfterSummerTotalSpill | Harvest,-2.321,-2.753,-1.905,0,0.098,1,0
+Wild only,AfterSummerTotalSpill,-0.049,-0.414,0.357,0.391,0.952,1.001,0
+All fish,AfterMaxTHours,0.093,-0.298,0.526,0.676,1.097,1,0
+All fish,AfterMaxTHours | Harvest,-2.287,-2.704,-1.878,0,0.102,1,0
+Wild only,AfterMaxTHours,0.052,-0.354,0.472,0.6,1.053,1,0
+All fish,AfterMaxTDays,-0.055,-0.373,0.31,0.346,0.946,1,0
+All fish,AfterMaxTDays | Harvest,-2.305,-2.732,-1.89,0,0.1,1,0
+Wild only,AfterMaxTDays,-0.054,-0.432,0.353,0.383,0.948,1,0
+All fish,AfterMaxTTotalSpill,-0.083,-0.474,0.306,0.323,0.92,1,0
+All fish,AfterMaxTTotalSpill | Harvest,-2.294,-2.707,-1.882,0,0.101,1,0
+Wild only,AfterMaxTTotalSpill,0.028,-0.37,0.443,0.546,1.029,1,1
+All fish,SepNovHours,0.028,-0.179,0.274,0.577,1.028,1,0
+All fish,SepNovHours | Harvest,-2.291,-2.718,-1.863,0,0.101,1,0
+Wild only,SepNovHours,0.092,-0.304,0.551,0.658,1.097,1,0
+All fish,SepNovDays,-0.076,-0.337,0.234,0.275,0.926,1,0
+All fish,SepNovDays | Harvest,-2.322,-2.737,-1.903,0,0.098,1,0
+Wild only,SepNovDays,-0.045,-0.419,0.345,0.395,0.956,1,0
+All fish,SepNovTotalSpill,-0.158,-0.406,0.1,0.109,0.854,1,0
+All fish,SepNovTotalSpill | Harvest,-2.349,-2.77,-1.916,0,0.096,1,0
+Wild only,SepNovTotalSpill,0.01,-0.37,0.429,0.506,1.01,1,0
+All fish,FallSpillHours,-0.305,-0.546,-0.072,0.005,0.737,1.001,0
+All fish,FallSpillHours | Harvest,-2.178,-2.59,-1.781,0,0.113,1,0
+Wild only,FallSpillHours,-0.021,-0.431,0.379,0.462,0.98,1,0
+All fish,FallSpillDays,-0.166,-0.394,0.093,0.092,0.847,1,0
+All fish,FallSpillDays | Harvest,-2.327,-2.726,-1.912,0,0.098,1,0
+Wild only,FallSpillDays,-0.088,-0.469,0.3,0.317,0.916,1,0
+All fish,FallTotalSpill,-0.029,-0.405,0.331,0.444,0.972,1,0
+All fish,FallTotalSpill | Harvest,-2.288,-2.707,-1.88,0,0.101,1,0
+Wild only,FallTotalSpill,-0.185,-0.555,0.19,0.163,0.831,1,0
+B1 origin x harvest,Hatchery,-0.481,-1.456,0.509,0.172,0.618,1,0
+B1 origin x harvest,HarvestOpen,-0.557,-1.515,0.371,0.118,0.573,1,0
+B1 origin x harvest,HxOpen,-1.772,-2.806,-0.756,0.001,0.17,1,0
+B1 origin x harvest,"Harvest effect, hatchery fish",-2.33,-3.464,-1.251,0,0.097,NA,NA
+B2 origin x harvest + origin-specific trend,Hatchery,-0.846,-1.823,0.174,0.05,0.429,1.001,0
+B2 origin x harvest + origin-specific trend,HarvestOpen,0.222,-0.667,1.092,0.691,1.249,1,0
+B2 origin x harvest + origin-specific trend,HxOpen,-0.987,-2.065,0.059,0.033,0.373,1.001,0
+B2 origin x harvest + origin-specific trend,year_c,0.62,-0.377,1.627,0.887,1.859,1,0
+B2 origin x harvest + origin-specific trend,Hxyr,1.557,0.511,2.596,0.998,4.744,1,0
+B2 origin x harvest + origin-specific trend,"Harvest effect, hatchery fish",-0.764,-1.854,0.275,0.078,0.466,NA,NA
+B3 hatchery only: harvest + trend,HarvestOpen,-0.661,-1.745,0.366,0.112,0.517,1,0
+B3 hatchery only: harvest + trend,year_c,2.093,1.435,2.742,1,8.112,1,0
+B4 hatchery open years: trend,year_c,2.017,1.325,2.695,1,7.514,1,0
+B4 hatchery open years: trend,"Predicted closed-yr hatchery return (observed 0.765, n=17)",0.577,0.428,0.703,0.999,NA,NA,NA
