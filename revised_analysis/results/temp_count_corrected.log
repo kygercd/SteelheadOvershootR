@@ -1,0 +1,198 @@
+# A tibble: 20 × 13
+      yr TempAugSep n_augsep n_wel_augsep TempMax WellsCount WellsWildCount
+   <dbl>      <dbl>    <int>        <int>   <dbl>      <dbl>          <dbl>
+ 1  2004       19.2       47           47    19.9       9243           5550
+ 2  2005       18.9       47           47    19.5       7140           2706
+ 3  2006       19.1       61           49    19.8       6646           2552
+ 4  2007       19.1       61            0    20.3       7455           3382
+ 5  2008       18.7       61           47    19.7       9663           3700
+ 6  2009       18.4       61           61    19.3      25190           8820
+ 7  2010       18.3       61           61    18.9      12668           5338
+ 8  2011       18.1       61           46    19.0      11946           4609
+ 9  2012       17.8       61           50    18.3       9677           4169
+10  2013       19.4       61           60    20.2       7158           3364
+11  2014       19.1       61           61    19.6       7613           3734
+12  2015       19.0       61           61    20.0       9106           3522
+13  2016       18.5       61           61    19.3       4785           1684
+14  2017       18.8       61           59    20.1       3720           1666
+15  2018       18.8       61           61    19.6       3799           1548
+16  2019       18.6       61           61    19.6       2715           1626
+17  2020       18.3       61           61    19.2       4339           1612
+18  2021       19.1       61           61    20.1       3083           1134
+19  2022       18.8       61           61    19.7       4376           1148
+20  2023       19.1       61           61    19.9       5099           1493
+   SpillYear     n n_wild   down HarvestOpen FallSpillHours
+       <dbl> <int>  <int>  <dbl>       <int>          <dbl>
+ 1      2005   104      0 0.0962           1            653
+ 2      2006   108      0 0.0556           1            693
+ 3      2007   131      0 0.0687           1            632
+ 4      2008   108      3 0.130            1            655
+ 5      2009   152      3 0.164            1            644
+ 6      2010   318     31 0.296            1            626
+ 7      2011   201     14 0.289            1            631
+ 8      2012   151     17 0.384            1            634
+ 9      2013   140     10 0.307            1            600
+10      2014    48     14 0.417            1            465
+11      2015    39     25 0.590            1            460
+12      2016    68     29 0.529            1            460
+13      2017    17     14 0.706            0            460
+14      2018    11      3 0.727            0            523
+15      2019     9      4 0.667            0            574
+16      2020    14      8 0.786            0            527
+17      2021    26      9 0.615            0            725
+18      2022     1      1 1                0            342
+19      2023     4      0 0.5              0            341
+20      2024     3      0 0.667            0             52
+
+Year-level correlations (n = 20 years):
+               TempAugSep TempMax logCount FallSpillHours HarvestOpen SpillYear
+TempAugSep           1.00    0.90    -0.28          -0.39        0.00     -0.02
+TempMax              0.90    1.00    -0.34          -0.33       -0.12      0.07
+logCount            -0.28   -0.34     1.00           0.38        0.82     -0.67
+FallSpillHours      -0.39   -0.33     0.38           1.00        0.49     -0.69
+HarvestOpen          0.00   -0.12     0.82           0.49        1.00     -0.85
+SpillYear           -0.02    0.07    -0.67          -0.69       -0.85      1.00
+Fitting All_Base 
+Fitting Wild_Base 
+Fitting All_TempAugSep 
+Fitting Wild_TempAugSep 
+Fitting All_TempMax 
+Fitting Wild_TempMax 
+Fitting All_Count 
+Fitting Wild_Count 
+Fitting All_TempAugSep_Count 
+Fitting Wild_TempAugSep_Count 
+Warning messages:
+1: There were 3 divergent transitions after warmup. See
+https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
+to find out why this is a problem and how to eliminate them. 
+2: Examine the pairs() plot to diagnose sampling problems
+ 
+Fitting B2_Base 
+Fitting B2_TempAugSep_Count 
+# A tibble: 39 × 10
+   Model                                               
+   <chr>                                               
+ 1 All fish: Base                                      
+ 2 All fish: Base                                      
+ 3 Wild only: Base                                     
+ 4 All fish: TempAugSep                                
+ 5 All fish: TempAugSep                                
+ 6 All fish: TempAugSep                                
+ 7 Wild only: TempAugSep                               
+ 8 Wild only: TempAugSep                               
+ 9 All fish: TempMax                                   
+10 All fish: TempMax                                   
+11 All fish: TempMax                                   
+12 Wild only: TempMax                                  
+13 Wild only: TempMax                                  
+14 All fish: Count                                     
+15 All fish: Count                                     
+16 All fish: Count                                     
+17 Wild only: Count                                    
+18 Wild only: Count                                    
+19 All fish: TempAugSep_Count                          
+20 All fish: TempAugSep_Count                          
+21 All fish: TempAugSep_Count                          
+22 All fish: TempAugSep_Count                          
+23 Wild only: TempAugSep_Count                         
+24 Wild only: TempAugSep_Count                         
+25 Wild only: TempAugSep_Count                         
+26 B2 origin x harvest + origin trend: Base            
+27 B2 origin x harvest + origin trend: Base            
+28 B2 origin x harvest + origin trend: Base            
+29 B2 origin x harvest + origin trend: Base            
+30 B2 origin x harvest + origin trend: Base            
+31 B2 origin x harvest + origin trend: Base            
+32 B2 origin x harvest + origin trend: TempAugSep_Count
+33 B2 origin x harvest + origin trend: TempAugSep_Count
+34 B2 origin x harvest + origin trend: TempAugSep_Count
+35 B2 origin x harvest + origin trend: TempAugSep_Count
+36 B2 origin x harvest + origin trend: TempAugSep_Count
+37 B2 origin x harvest + origin trend: TempAugSep_Count
+38 B2 origin x harvest + origin trend: TempAugSep_Count
+39 B2 origin x harvest + origin trend: TempAugSep_Count
+   Term                            Mean Lower95 Upper95 P_gt0    OR  Rhat
+   <chr>                          <dbl>   <dbl>   <dbl> <dbl> <dbl> <dbl>
+ 1 spill_std                     -0.188  -0.403   0.022 0.041 0.829  1.00
+ 2 HarvestExposure               -2.10   -2.49   -1.72  0     0.122  1   
+ 3 spill_std                      0.065  -0.36    0.457 0.635 1.07   1   
+ 4 spill_std                     -0.326  -0.503  -0.133 0.001 0.722  1   
+ 5 HarvestExposure               -2.07   -2.44   -1.71  0     0.126  1.00
+ 6 temp_std                      -0.415  -0.622  -0.196 0     0.66   1   
+ 7 spill_std                      0.197  -0.36    0.758 0.758 1.22   1   
+ 8 temp_std                       0.187  -0.364   0.743 0.751 1.21   1   
+ 9 spill_std                     -0.267  -0.466  -0.046 0.01  0.766  1.00
+10 HarvestExposure               -2.09   -2.48   -1.72  0     0.123  1   
+11 temp_std                      -0.305  -0.567  -0.029 0.017 0.737  1   
+12 spill_std                      0.198  -0.315   0.7   0.789 1.22   1   
+13 temp_std                       0.213  -0.282   0.706 0.811 1.24   1   
+14 spill_std                     -0.225  -0.429  -0.011 0.019 0.798  1   
+15 HarvestExposure               -2.20   -2.62   -1.79  0     0.11   1   
+16 count_std                      0.222  -0.108   0.524 0.916 1.25   1   
+17 spill_std                      0.034  -0.412   0.474 0.563 1.03   1   
+18 count_std                      0.086  -0.368   0.529 0.659 1.09   1   
+19 spill_std                     -0.335  -0.499  -0.156 0     0.715  1.00
+20 HarvestExposure               -2.18   -2.56   -1.80  0     0.113  1   
+21 temp_std                      -0.368  -0.576  -0.162 0.001 0.692  1   
+22 count_std                      0.148  -0.075   0.361 0.917 1.16   1.00
+23 spill_std                      0.165  -0.423   0.764 0.714 1.18   1   
+24 temp_std                       0.185  -0.381   0.752 0.745 1.20   1   
+25 count_std                      0.086  -0.373   0.532 0.655 1.09   1   
+26 Hatchery                      -1.43   -2.28   -0.583 0     0.24   1   
+27 HarvestOpen                    0.28   -0.61    1.14  0.74  1.32   1   
+28 HxOpen                        -0.457  -1.42    0.508 0.182 0.633  1.00
+29 year_c                         0.553  -0.424   1.55  0.865 1.74   1   
+30 Hxyr                           1.28    0.248   2.32  0.992 3.60   1   
+31 Harvest effect, hatchery fish -0.177  -1.09    0.65  0.355 0.838 NA   
+32 Hatchery                      -1.35   -2.18   -0.514 0     0.259  1   
+33 HarvestOpen                    0.004  -0.899   0.883 0.51  1.00   1   
+34 HxOpen                        -0.623  -1.58    0.339 0.106 0.536  1   
+35 year_c                         0.688  -0.297   1.67  0.913 1.99   1   
+36 Hxyr                           1.07    0.02    2.11  0.977 2.92   1   
+37 temp_std                      -0.083  -0.261   0.097 0.176 0.921  1   
+38 count_std                      0.205  -0.012   0.424 0.97  1.23   1   
+39 Harvest effect, hatchery fish -0.62   -1.5     0.234 0.077 0.538 NA   
+   Divergent sd_year
+       <dbl>   <dbl>
+ 1         0   0.555
+ 2         0   0.555
+ 3         0   0.289
+ 4         0   0.276
+ 5         0   0.276
+ 6         0   0.276
+ 7         0   0.302
+ 8         0   0.302
+ 9         0   0.427
+10         0   0.427
+11         0   0.427
+12         0   0.281
+13         0   0.281
+14         0   0.486
+15         0   0.486
+16         0   0.486
+17         0   0.317
+18         0   0.317
+19         3   0.23 
+20         3   0.23 
+21         3   0.23 
+22         3   0.23 
+23         0   0.335
+24         0   0.335
+25         0   0.335
+26         0   0.232
+27         0   0.232
+28         0   0.232
+29         0   0.232
+30         0   0.232
+31        NA  NA    
+32         0   0.128
+33         0   0.128
+34         0   0.128
+35         0   0.128
+36         0   0.128
+37         0   0.128
+38         0   0.128
+39        NA  NA    
+
+DONE
