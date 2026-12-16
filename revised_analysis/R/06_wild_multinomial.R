@@ -26,7 +26,7 @@ classify <- function(s) {
   "Unknown"
 }
 
-spill <- read_csv("merged_spill_2000_2024.csv", show_col_types = FALSE) %>%
+spill <- read_csv("revised_analysis/data/merged_spill_corrected.csv.gz", show_col_types = FALSE) %>%
   mutate(DateTime = parse_date_time(DateTime, c("ymd HMS", "ymd")),
          Year = year(DateTime), Month = month(DateTime), Day = day(DateTime))
 metrics <- function(d) d %>% group_by(Year) %>%

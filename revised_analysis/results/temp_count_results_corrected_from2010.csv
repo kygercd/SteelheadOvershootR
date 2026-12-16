@@ -1,29 +1,29 @@
 Model,Term,Mean,Lower95,Upper95,P_gt0,OR,Rhat,Divergent,sd_year
-All fish: Base,spill_std,-0.062,-0.223,0.099,0.225,0.94,1,0,0.128
-All fish: Base,HarvestExposure,-1.904,-2.261,-1.557,0,0.149,1,0,0.128
-Wild only: Base,spill_std,0.096,-0.329,0.514,0.677,1.101,1,0,0.311
-All fish: TempAugSep,spill_std,-0.081,-0.311,0.156,0.244,0.923,1,0,0.142
-All fish: TempAugSep,HarvestExposure,-1.915,-2.281,-1.558,0,0.147,1.001,0,0.142
-All fish: TempAugSep,temp_std,-0.03,-0.263,0.214,0.395,0.971,1,0,0.142
-Wild only: TempAugSep,spill_std,0.323,-0.324,0.965,0.851,1.381,1,0,0.307
-Wild only: TempAugSep,temp_std,0.298,-0.309,0.904,0.837,1.347,1,0,0.307
-All fish: TempMax,spill_std,-0.054,-0.26,0.154,0.295,0.947,1,1,0.147
-All fish: TempMax,HarvestExposure,-1.909,-2.274,-1.557,0,0.148,1,1,0.147
-All fish: TempMax,temp_std,0.008,-0.212,0.238,0.525,1.008,1,1,0.147
-Wild only: TempMax,spill_std,0.33,-0.238,0.888,0.882,1.391,1,0,0.289
-Wild only: TempMax,temp_std,0.34,-0.192,0.874,0.903,1.405,1,0,0.289
-All fish: Count,spill_std,-0.059,-0.234,0.118,0.25,0.943,1,0,0.147
-All fish: Count,HarvestExposure,-1.908,-2.307,-1.531,0,0.148,1,0,0.147
-All fish: Count,count_std,0.001,-0.209,0.234,0.489,1.001,1,0,0.147
-Wild only: Count,spill_std,0.066,-0.411,0.532,0.62,1.068,1.001,0,0.347
-Wild only: Count,count_std,0.072,-0.41,0.54,0.631,1.075,1,0,0.347
-All fish: TempAugSep_Count,spill_std,-0.078,-0.327,0.17,0.266,0.925,1.001,0,0.166
-All fish: TempAugSep_Count,HarvestExposure,-1.925,-2.333,-1.533,0,0.146,1,0,0.166
-All fish: TempAugSep_Count,temp_std,-0.025,-0.28,0.236,0.411,0.975,1,0,0.166
-All fish: TempAugSep_Count,count_std,0.009,-0.214,0.25,0.522,1.009,1,0,0.166
-Wild only: TempAugSep_Count,spill_std,0.299,-0.368,0.976,0.82,1.349,1,0,0.348
-Wild only: TempAugSep_Count,temp_std,0.303,-0.325,0.935,0.832,1.354,1,0,0.348
-Wild only: TempAugSep_Count,count_std,0.07,-0.405,0.531,0.621,1.073,1,0,0.348
+All fish: Base,spill_std,-0.06,-0.22,0.1,0.229,0.942,1,0,0.129
+All fish: Base,HarvestExposure,-1.906,-2.264,-1.565,0,0.149,1,0,0.129
+Wild only: Base,spill_std,0.092,-0.327,0.49,0.682,1.096,1,0,0.311
+All fish: TempAugSep,spill_std,-0.08,-0.308,0.151,0.241,0.923,1,1,0.141
+All fish: TempAugSep,HarvestExposure,-1.912,-2.277,-1.554,0,0.148,1.001,1,0.141
+All fish: TempAugSep,temp_std,-0.028,-0.265,0.214,0.4,0.972,1,1,0.141
+Wild only: TempAugSep,spill_std,0.324,-0.311,0.948,0.852,1.382,1,0,0.31
+Wild only: TempAugSep,temp_std,0.302,-0.314,0.905,0.84,1.353,1.001,0,0.31
+All fish: TempMax,spill_std,-0.057,-0.259,0.149,0.288,0.945,1,0,0.147
+All fish: TempMax,HarvestExposure,-1.906,-2.271,-1.557,0,0.149,1,0,0.147
+All fish: TempMax,temp_std,0.006,-0.216,0.236,0.514,1.006,1,0,0.147
+Wild only: TempMax,spill_std,0.324,-0.254,0.886,0.877,1.382,1,0,0.29
+Wild only: TempMax,temp_std,0.332,-0.21,0.867,0.889,1.393,1.001,0,0.29
+All fish: Count,spill_std,-0.057,-0.233,0.116,0.252,0.944,1,0,0.145
+All fish: Count,HarvestExposure,-1.908,-2.303,-1.536,0,0.148,1.001,0,0.145
+All fish: Count,count_std,0.001,-0.205,0.232,0.485,1.001,1,0,0.145
+Wild only: Count,spill_std,0.065,-0.41,0.53,0.619,1.068,1.001,0,0.341
+Wild only: Count,count_std,0.071,-0.411,0.527,0.632,1.074,1,0,0.341
+All fish: TempAugSep_Count,spill_std,-0.079,-0.325,0.168,0.262,0.924,1,5,0.164
+All fish: TempAugSep_Count,HarvestExposure,-1.925,-2.336,-1.535,0,0.146,1,5,0.164
+All fish: TempAugSep_Count,temp_std,-0.027,-0.274,0.23,0.404,0.973,1,5,0.164
+All fish: TempAugSep_Count,count_std,0.009,-0.212,0.253,0.519,1.009,1,5,0.164
+Wild only: TempAugSep_Count,spill_std,0.296,-0.383,0.976,0.81,1.345,1,0,0.343
+Wild only: TempAugSep_Count,temp_std,0.297,-0.324,0.926,0.827,1.346,1,0,0.343
+Wild only: TempAugSep_Count,count_std,0.063,-0.428,0.535,0.615,1.065,1.001,0,0.343
 B2 origin x harvest + origin trend: Base,Hatchery,-1.136,-1.987,-0.303,0.005,0.321,1.001,0,0.114
 B2 origin x harvest + origin trend: Base,HarvestOpen,-0.06,-0.913,0.799,0.445,0.942,1,0,0.114
 B2 origin x harvest + origin trend: Base,HxOpen,-0.84,-1.81,0.119,0.042,0.432,1,0,0.114

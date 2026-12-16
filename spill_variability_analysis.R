@@ -12,11 +12,14 @@ set.seed(42)
 # ---- Load data ---------------------------------------------------------------
 df <- read.csv("full_year_summary_with_harvest_R.csv")
 
-# Compute SpillDays from SpillHours (hours / 24)
+# Spill metrics from the corrected hourly data (revised_analysis steps 0 and 10)
+metrics <- read.csv("revised_analysis/results/spill_metrics_by_year_manuscript.csv") %>%
+  select(SpillYear, FallSpillHours = FallHours, FallSpillDays = FallDays, FallTotalSpill = FallVolume,
+         SpringSpillHours = SpringHours, SpringSpillDays = SpringDays, SpringTotalSpill = SpringVolume)
 df <- df %>%
+  select(-any_of(names(metrics)[-1])) %>%
+  left_join(metrics, by = "SpillYear") %>%
   mutate(
-    FallSpillDays  = FallSpillHours  / 24,
-    SpringSpillDays = SpringSpillHours / 24,
     # Standardized versions (z-scores) as used in the model
     FallTotalSpill_z   = scale(FallTotalSpill)[,1],
     SpringTotalSpill_z = scale(SpringTotalSpill)[,1],
@@ -24,8 +27,9 @@ df <- df %>%
     SpringSpillHours_z = scale(SpringSpillHours)[,1],
     FallSpillDays_z    = scale(FallSpillDays)[,1],
     SpringSpillDays_z  = scale(SpringSpillDays)[,1],
-    HarvestPeriod = ifelse(SpillYear <= 2015 | SpillYear >= 2024,
-                           "Harvest Open", "Harvest Closed")
+    # Harvest was closed in calendar years 2016-2023. Fish of spill year Y arrive
+    # mostly in the fall of Y - 1, so closed spill years are 2017-2024.
+    HarvestPeriod = ifelse(SpillYear <= 2016, "Harvest Open", "Harvest Closed")
   )
 
 # ---- Summary statistics ------------------------------------------------------
@@ -297,7 +301,7 @@ p5 <- ggplot(metric_summary, aes(y = Metric, x = CV_pct, color = Season)) +
   geom_text(aes(label = sprintf("%.0f%%", CV_pct)),
             nudge_x = 2.5, size = 3.5, color = "grey20") +
   scale_color_manual(values = c("Fall" = "#D4813A", "Spring" = "#4A86B8")) +
-  scale_x_continuous(limits = c(0, 130), expand = expansion(mult = c(0, 0.05))) +
+  scale_x_continuous(limits = c(0, 150), expand = expansion(mult = c(0, 0.05))) +
   labs(
     title = "Coefficient of Variation (CV) by Spill Metric",
     subtitle = "CV = SD / Mean × 100%. Higher CV = greater interannual variability.",
@@ -325,7 +329,8 @@ df_long_raw <- df %>%
   mutate(Season = ifelse(grepl("Fall", Metric), "Fall (Aug–Nov)", "Spring (Jan–Mar)"))
 
 p6 <- ggplot(df_long_raw %>% filter(grepl("Total Spill", Metric)),
-             aes(x = SpillYear, y = Value / 1000, color = Season, shape = HarvestPeriod)) +
+             aes(x = SpillYear, y = Value / 1000, color = Season, shape = HarvestPeriod,
+                 group = Season)) +
   geom_line(linewidth = 0.8, alpha = 0.7) +
   geom_point(size = 3) +
   geom_smooth(method = "lm", se = FALSE, linetype = "dashed", linewidth = 0.7) +
@@ -335,7 +340,7 @@ p6 <- ggplot(df_long_raw %>% filter(grepl("Total Spill", Metric)),
   scale_x_continuous(breaks = seq(2005, 2024, 2)) +
   labs(
     title = "Temporal Trends in Total Spill Volume at Wells Dam (2005–2024)",
-    subtitle = "Dashed lines = linear trends. Triangles = harvest-closed years (2016–2023).",
+    subtitle = "Dashed lines = linear trends. Triangles = harvest-closed spill years (2017–2024).",
     x = "Spill Year", y = "Total Spill (×1,000 KCFS-hrs)", color = "Season"
   ) +
   theme_bw(base_size = 11) +

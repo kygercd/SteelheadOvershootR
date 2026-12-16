@@ -30,8 +30,8 @@
 10      2019     9      4 0.667           0            574
 11      2020    14      8 0.786           0            527
 12      2021    26      9 0.615           0            725
-13      2022     1      1 1               0            342
-14      2023     4      0 0.5             0            341
+13      2022     1      1 1               0            341
+14      2023     4      0 0.5             0            339
 15      2024     3      0 0.667           0             52
 
 Year-level correlations (n = 15 years):
@@ -57,6 +57,11 @@ Warning messages:
 https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
 to find out why this is a problem and how to eliminate them. 
 2: Examine the pairs() plot to diagnose sampling problems
+ 
+3: There were 5 divergent transitions after warmup. See
+https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
+to find out why this is a problem and how to eliminate them. 
+4: Examine the pairs() plot to diagnose sampling problems
  
 Fitting B2_Base 
 Fitting B2_TempAugSep_Count 
@@ -110,31 +115,31 @@ to find out why this is a problem and how to eliminate them.
 39 B2 origin x harvest + origin trend: TempAugSep_Count
    Term                            Mean Lower95 Upper95 P_gt0    OR  Rhat
    <chr>                          <dbl>   <dbl>   <dbl> <dbl> <dbl> <dbl>
- 1 spill_std                     -0.062  -0.223   0.099 0.225 0.94   1   
- 2 HarvestExposure               -1.90   -2.26   -1.56  0     0.149  1   
- 3 spill_std                      0.096  -0.329   0.514 0.677 1.10   1   
- 4 spill_std                     -0.081  -0.311   0.156 0.244 0.923  1   
- 5 HarvestExposure               -1.92   -2.28   -1.56  0     0.147  1.00
- 6 temp_std                      -0.03   -0.263   0.214 0.395 0.971  1   
- 7 spill_std                      0.323  -0.324   0.965 0.851 1.38   1   
- 8 temp_std                       0.298  -0.309   0.904 0.837 1.35   1   
- 9 spill_std                     -0.054  -0.26    0.154 0.295 0.947  1   
-10 HarvestExposure               -1.91   -2.27   -1.56  0     0.148  1   
-11 temp_std                       0.008  -0.212   0.238 0.525 1.01   1   
-12 spill_std                      0.33   -0.238   0.888 0.882 1.39   1   
-13 temp_std                       0.34   -0.192   0.874 0.903 1.40   1   
-14 spill_std                     -0.059  -0.234   0.118 0.25  0.943  1   
-15 HarvestExposure               -1.91   -2.31   -1.53  0     0.148  1   
-16 count_std                      0.001  -0.209   0.234 0.489 1.00   1   
-17 spill_std                      0.066  -0.411   0.532 0.62  1.07   1.00
-18 count_std                      0.072  -0.41    0.54  0.631 1.08   1   
-19 spill_std                     -0.078  -0.327   0.17  0.266 0.925  1.00
-20 HarvestExposure               -1.92   -2.33   -1.53  0     0.146  1   
-21 temp_std                      -0.025  -0.28    0.236 0.411 0.975  1   
-22 count_std                      0.009  -0.214   0.25  0.522 1.01   1   
-23 spill_std                      0.299  -0.368   0.976 0.82  1.35   1   
-24 temp_std                       0.303  -0.325   0.935 0.832 1.35   1   
-25 count_std                      0.07   -0.405   0.531 0.621 1.07   1   
+ 1 spill_std                     -0.06   -0.22    0.1   0.229 0.942  1   
+ 2 HarvestExposure               -1.91   -2.26   -1.56  0     0.149  1   
+ 3 spill_std                      0.092  -0.327   0.49  0.682 1.10   1   
+ 4 spill_std                     -0.08   -0.308   0.151 0.241 0.923  1   
+ 5 HarvestExposure               -1.91   -2.28   -1.55  0     0.148  1.00
+ 6 temp_std                      -0.028  -0.265   0.214 0.4   0.972  1   
+ 7 spill_std                      0.324  -0.311   0.948 0.852 1.38   1   
+ 8 temp_std                       0.302  -0.314   0.905 0.84  1.35   1.00
+ 9 spill_std                     -0.057  -0.259   0.149 0.288 0.945  1   
+10 HarvestExposure               -1.91   -2.27   -1.56  0     0.149  1   
+11 temp_std                       0.006  -0.216   0.236 0.514 1.01   1   
+12 spill_std                      0.324  -0.254   0.886 0.877 1.38   1   
+13 temp_std                       0.332  -0.21    0.867 0.889 1.39   1.00
+14 spill_std                     -0.057  -0.233   0.116 0.252 0.944  1   
+15 HarvestExposure               -1.91   -2.30   -1.54  0     0.148  1.00
+16 count_std                      0.001  -0.205   0.232 0.485 1.00   1   
+17 spill_std                      0.065  -0.41    0.53  0.619 1.07   1.00
+18 count_std                      0.071  -0.411   0.527 0.632 1.07   1   
+19 spill_std                     -0.079  -0.325   0.168 0.262 0.924  1   
+20 HarvestExposure               -1.92   -2.34   -1.54  0     0.146  1   
+21 temp_std                      -0.027  -0.274   0.23  0.404 0.973  1   
+22 count_std                      0.009  -0.212   0.253 0.519 1.01   1   
+23 spill_std                      0.296  -0.383   0.976 0.81  1.34   1   
+24 temp_std                       0.297  -0.324   0.926 0.827 1.35   1   
+25 count_std                      0.063  -0.428   0.535 0.615 1.06   1.00
 26 Hatchery                      -1.14   -1.99   -0.303 0.005 0.321  1.00
 27 HarvestOpen                   -0.06   -0.913   0.799 0.445 0.942  1   
 28 HxOpen                        -0.84   -1.81    0.119 0.042 0.432  1   
@@ -151,31 +156,31 @@ to find out why this is a problem and how to eliminate them.
 39 Harvest effect, hatchery fish -0.902  -1.90    0.069 0.035 0.406 NA   
    Divergent sd_year
        <dbl>   <dbl>
- 1         0   0.128
- 2         0   0.128
+ 1         0   0.129
+ 2         0   0.129
  3         0   0.311
- 4         0   0.142
- 5         0   0.142
- 6         0   0.142
- 7         0   0.307
- 8         0   0.307
- 9         1   0.147
-10         1   0.147
-11         1   0.147
-12         0   0.289
-13         0   0.289
-14         0   0.147
-15         0   0.147
-16         0   0.147
-17         0   0.347
-18         0   0.347
-19         0   0.166
-20         0   0.166
-21         0   0.166
-22         0   0.166
-23         0   0.348
-24         0   0.348
-25         0   0.348
+ 4         1   0.141
+ 5         1   0.141
+ 6         1   0.141
+ 7         0   0.31 
+ 8         0   0.31 
+ 9         0   0.147
+10         0   0.147
+11         0   0.147
+12         0   0.29 
+13         0   0.29 
+14         0   0.145
+15         0   0.145
+16         0   0.145
+17         0   0.341
+18         0   0.341
+19         5   0.164
+20         5   0.164
+21         5   0.164
+22         5   0.164
+23         0   0.343
+24         0   0.343
+25         0   0.343
 26         0   0.114
 27         0   0.114
 28         0   0.114

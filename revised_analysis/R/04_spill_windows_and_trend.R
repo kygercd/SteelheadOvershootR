@@ -38,7 +38,8 @@ fish <- read_csv(in_csv, show_col_types = FALSE) %>%
          Hatchery    = as.integer(`Rear Type Code` == "H"),
          HarvestOpen = as.integer(Harvest_Status == "Open"))
 
-hourly <- read_csv("merged_spill_2000_2024.csv", show_col_types = FALSE,
+# corrected spill file (step 0), except for the run on the original data set
+hourly <- read_csv(if (grepl("corrected", in_csv)) "revised_analysis/data/merged_spill_corrected.csv.gz" else "merged_spill_2000_2024.csv", show_col_types = FALSE,
                    col_select = c(DateTime, `SPILL (KCFS)`, `TEMP AT SENSOR (C)`)) %>%
   rename(spill = `SPILL (KCFS)`, temp = `TEMP AT SENSOR (C)`) %>%
   mutate(DateTime = parse_date_time(DateTime, c("ymd HMS", "ymd")),

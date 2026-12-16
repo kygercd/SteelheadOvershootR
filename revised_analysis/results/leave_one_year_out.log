@@ -1,0 +1,105 @@
+# A tibble: 29 × 4
+   SpillYear HarvestExposure     n     y
+       <dbl>           <dbl> <int> <dbl>
+ 1      2005               1   104    10
+ 2      2006               1   108     6
+ 3      2007               1   131     9
+ 4      2008               0     3     2
+ 5      2008               1   105    12
+ 6      2009               0     3     2
+ 7      2009               1   149    23
+ 8      2010               0    31    26
+ 9      2010               1   287    68
+10      2011               0    14    11
+11      2011               1   187    47
+12      2012               0    17    13
+13      2012               1   134    45
+14      2013               0    10     6
+15      2013               1   130    37
+16      2014               0    14    13
+17      2014               1    34     7
+18      2015               0    25    16
+19      2015               1    14     7
+20      2016               0    29    22
+21      2016               1    39    14
+22      2017               0    17    12
+23      2018               0    11     8
+24      2019               0     9     6
+25      2020               0    14    11
+26      2021               0    26    16
+27      2022               0     1     1
+28      2023               0     4     2
+29      2024               0     3     2
+# A tibble: 32 × 4
+   model        par     grouped  step10
+   <chr>        <chr>     <dbl>   <dbl>
+ 1 No spill     harvest -2.18   -2.17  
+ 2 No spill     sigma    0.621   0.622 
+ 3 FallHours    fall    -0.191  -0.188 
+ 4 FallHours    harvest -2.10   -2.10  
+ 5 FallHours    sigma    0.551   0.555 
+ 6 SpringHours  spring   0.0845  0.0842
+ 7 SpringHours  harvest -2.14   -2.15  
+ 8 SpringHours  sigma    0.633   0.634 
+ 9 Joint Hours  fall    -0.179  -0.175 
+10 Joint Hours  spring   0.0387  0.0393
+11 Joint Hours  harvest -2.09   -2.09  
+12 Joint Hours  sigma    0.575   0.577 
+13 FallDays     fall    -0.219  -0.219 
+14 FallDays     harvest -2.22   -2.22  
+15 FallDays     sigma    0.541   0.538 
+16 SpringDays   spring   0.0772  0.0753
+17 SpringDays   harvest -2.16   -2.15  
+18 SpringDays   sigma    0.638   0.642 
+19 Joint Days   fall    -0.212  -0.217 
+20 Joint Days   spring   0.0665  0.0630
+21 Joint Days   harvest -2.19   -2.20  
+22 Joint Days   sigma    0.562   0.561 
+23 FallVolume   fall    -0.0352 -0.0348
+24 FallVolume   harvest -2.17   -2.17  
+25 FallVolume   sigma    0.645   0.646 
+26 SpringVolume spring   0.0194  0.0207
+27 SpringVolume harvest -2.17   -2.17  
+28 SpringVolume sigma    0.642   0.645 
+29 Joint Volume fall    -0.0318 -0.0298
+30 Joint Volume spring   0.0186  0.0187
+31 Joint Volume harvest -2.16   -2.16  
+32 Joint Volume sigma    0.668   0.667 
+Largest difference from step 10: 0.004659353 
+15:15:43 No spill 
+15:17:15 FallHours 
+15:18:50 SpringHours 
+15:20:30 Joint Hours 
+15:22:14 FallDays 
+15:23:48 SpringDays 
+15:25:30 Joint Days 
+15:27:16 FallVolume 
+15:29:04 SpringVolume 
+15:30:43 Joint Volume 
+# A tibble: 10 × 10
+   model         elpd diff_vs_no_spill se_diff years_better mcse_elpd diff_fish
+   <chr>        <dbl>            <dbl>   <dbl>        <int>     <dbl>     <dbl>
+ 1 FallDays     -827.            0.853   1.42            11    0.0288     10.0 
+ 2 FallHours    -828.            0.428   1.54            15    0.0284      4.34
+ 3 No spill     -828.            0       0                0    0.0262      0   
+ 4 Joint Days   -828.           -0.122   1.56            11    0.0301      6.33
+ 5 Joint Hours  -829.           -0.517   1.58            11    0.0297      1.02
+ 6 SpringHours  -829.           -0.817   0.659            7    0.0278     -3.26
+ 7 SpringDays   -829.           -0.988   0.634            7    0.0281     -5.87
+ 8 SpringVolume -829.           -1.02    0.449            6    0.0281     -3.93
+ 9 FallVolume   -829.           -1.09    0.641            6    0.0274     -7.06
+10 Joint Volume -830.           -2.03    0.708            3    0.0277     -9.95
+   se_diff_fish max_rhat divergent
+          <dbl>    <dbl>     <dbl>
+ 1         6.18     1.00         0
+ 2         7.36     1.00         0
+ 3         0        1.00         0
+ 4         6.60     1.00         0
+ 5         7.91     1.00         0
+ 6         3.96     1.00         0
+ 7         4.63     1.00         0
+ 8         2.54     1.00         0
+ 9         5.10     1.00         0
+10         5.18     1.00         0
+
+DONE

@@ -5,6 +5,7 @@ review of the July 2026 draft manuscript. All scripts are R and are run from the
 repository root, in order:
 
 ```sh
+Rscript revised_analysis/R/00_correct_spill_records.R
 Rscript revised_analysis/R/01_rebuild_fish_list.R
 Rscript revised_analysis/R/02_apply_tag_history_fates.R
 Rscript revised_analysis/R/03_prep_analysis_data.R
@@ -19,6 +20,9 @@ Rscript revised_analysis/R/09_detection_sensitivity.R
 # years with full downstream array coverage (see step 8)
 Rscript revised_analysis/R/04_spill_windows_and_trend.R revised_analysis/data/analysis_fish_corrected.csv corrected_from2010 2010
 Rscript revised_analysis/R/07_temperature_and_count_covariates.R revised_analysis/data/analysis_fish_corrected.csv corrected_from2010 2010
+Rscript revised_analysis/R/10_manuscript_followup_models.R
+Rscript revised_analysis/R/11_leave_one_year_out.R
+Rscript revised_analysis/R/12_year_effects_and_monthly_spill.R
 ```
 
 Steps 1-3, 5 and 8 run in seconds to a minute. Steps 4, 6, 7 and 9 fit Bayesian
@@ -43,6 +47,7 @@ Spill years before 2010 had little downstream detection capacity (step 8), so
 
 | Step | Script | What it does | Main outputs |
 |:--|:--|:--|:--|
+| 0 | `00_correct_spill_records.R` | Finds hourly DART spill records with shifted columns (210 hours, 2019-2023; total flow in the spill field) and sets them to missing. The raw `merged_spill_2000_2024.csv` is not changed. | `data/merged_spill_corrected.csv.gz`, `data/shifted_spill_records.csv` |
 | 1 | `01_rebuild_fish_list.R` | Adds natal-release fish missing from the original PTAGIS query (412 tags, mostly Chiwawa River hatchery releases), after checking that the same derivation reproduces the original 1,530 fish (first Wells date and spill year match for all). | `data/all_overshoot_fish_rebuilt.csv`, `data/rebuild_log.txt` |
 | 2 | `02_apply_tag_history_fates.R` | Uses complete tag histories (recaptures, recoveries) to set the last detection and fate of the added fish, and applies the Wells-trap censoring rule. | `data/all_overshoot_fish_corrected.csv`, `data/censored_tags_corrected.csv`, `data/tag_history_fate_review.csv` |
 | 3 | `03_prep_analysis_data.R` | The data-preparation section of `run_full_hierarchical_analysis_with_harvest.R`, unchanged, run on the corrected files. Run on the original files, it reproduces `analysis_fish_with_harvest_R.csv` exactly. | `data/analysis_fish_corrected.csv` (1,653 fish) |
@@ -52,6 +57,9 @@ Spill years before 2010 had little downstream detection capacity (step 8), so
 | 7 | `07_temperature_and_count_covariates.R` | Adds year-level temperature (mean Aug-Sep and maximum Jul-Oct forebay temperature, Wells gap-filled with Rocky Reach) and the Wells Dam steelhead count (Jun 1-Nov 15, log) to the manuscript model, the wild-only model and the origin x harvest + origin-trend model (B2). | `results/temp_count_results_<label>.csv`, `results/temp_count_by_year_<label>.csv` |
 | 8 | `08_downstream_detection_efficiency.R` | Array coverage by year; detection efficiency of RRJ (adults moving downstream), LWE and ENL; natal detection of non-overshoot fish as a benchmark; and, for each analysis fish, the estimated probability that a fallback fish of its group and year is detected below Wells. Needs step 5 output. | `results/downstream_array_coverage.csv`, `results/downstream_gate_efficiency.csv`, `results/downstream_pdet_by_fish.csv`, `results/downstream_detection_summary.txt` |
 | 9 | `09_detection_sensitivity.R` | Refits the manuscript model, B1, B2 and the wild-only model for 2005-2024, 2010-2024 and 2012-2024, the last two with and without a detection correction (P(detected downstream) = pdet x inv_logit(eta)). Needs step 8 output. | `results/detection_sensitivity_results_<label>.csv`, `results/detection_sensitivity_samples_<label>.csv` |
+| 10 | `10_manuscript_followup_models.R` | Manuscript models with corrected spill-day counts, joint fall + spring models, wild-only models with a population term, LOO comparison, year intercepts, and correlations among spill metrics. | `results/manuscript_followup_results.csv`, `results/manuscript_loo_comparison.csv`, `results/manuscript_year_intercepts.csv`, `results/spill_metric_correlations.csv`, `results/spill_metrics_by_year_manuscript.csv` |
+| 11 | `11_leave_one_year_out.R` | Leave-one-year-out cross-validation of the ten models in step 10, with the omitted year's intercept integrated out. | `results/leave_one_year_out_comparison.csv`, `results/leave_one_year_out_by_year.csv` |
+| 12 | `12_year_effects_and_monthly_spill.R` | Year-effects figure and monthly spill table. Needs step 10 output. | `results/year_effects_vs_spill.png`, `results/spill_by_month.csv` |
 
 `sites.R` holds the site and release-site definitions shared by steps 1, 2 and 5.
 

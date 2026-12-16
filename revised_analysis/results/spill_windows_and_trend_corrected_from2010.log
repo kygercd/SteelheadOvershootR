@@ -28,7 +28,7 @@ Window means (per fall):
 # A tibble: 1 × 9
   AfterSummerHours AfterSummerDays AfterSummerTotalSpill AfterMaxTHours
              <dbl>           <dbl>                 <dbl>          <dbl>
-1               54              14                   763             58
+1               54              14                   755             58
 # ℹ 5 more variables: AfterMaxTDays <dbl>, AfterMaxTTotalSpill <dbl>,
 #   SepNovHours <dbl>, SepNovDays <dbl>, SepNovTotalSpill <dbl>
 Fitting A_all_AfterSummerHours 
@@ -72,7 +72,7 @@ https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
 to find out why this is a problem and how to eliminate them. 
 4: Examine the pairs() plot to diagnose sampling problems
  
-5: There were 1 divergent transitions after warmup. See
+5: There were 3 divergent transitions after warmup. See
 https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
 to find out why this is a problem and how to eliminate them. 
 6: Examine the pairs() plot to diagnose sampling problems
@@ -157,51 +157,51 @@ to find out why this is a problem and how to eliminate them.
 59 B4 hatchery open years: trend              
    Term                                                         Mean Lower95
    <chr>                                                       <dbl>   <dbl>
- 1 AfterSummerHours                                           -0.095  -0.252
- 2 AfterSummerHours | Harvest                                 -2.02   -2.39 
- 3 AfterSummerHours                                            0.057  -0.341
- 4 AfterSummerDays                                            -0.076  -0.246
- 5 AfterSummerDays | Harvest                                  -2      -2.38 
- 6 AfterSummerDays                                            -0.036  -0.419
- 7 AfterSummerTotalSpill                                      -0.087  -0.256
+ 1 AfterSummerHours                                           -0.094  -0.251
+ 2 AfterSummerHours | Harvest                                 -2.02   -2.38 
+ 3 AfterSummerHours                                            0.058  -0.335
+ 4 AfterSummerDays                                            -0.075  -0.241
+ 5 AfterSummerDays | Harvest                                  -2.00   -2.36 
+ 6 AfterSummerDays                                            -0.036  -0.412
+ 7 AfterSummerTotalSpill                                      -0.087  -0.259
  8 AfterSummerTotalSpill | Harvest                            -2.00   -2.37 
- 9 AfterSummerTotalSpill                                      -0.037  -0.407
-10 AfterMaxTHours                                             -0.041  -0.225
-11 AfterMaxTHours | Harvest                                   -1.96   -2.32 
-12 AfterMaxTHours                                              0.018  -0.403
-13 AfterMaxTDays                                              -0.061  -0.238
+ 9 AfterSummerTotalSpill                                      -0.038  -0.418
+10 AfterMaxTHours                                             -0.039  -0.227
+11 AfterMaxTHours | Harvest                                   -1.96   -2.31 
+12 AfterMaxTHours                                              0.015  -0.391
+13 AfterMaxTDays                                              -0.058  -0.238
 14 AfterMaxTDays | Harvest                                    -1.98   -2.36 
-15 AfterMaxTDays                                              -0.05   -0.438
-16 AfterMaxTTotalSpill                                        -0.012  -0.2  
-17 AfterMaxTTotalSpill | Harvest                              -1.95   -2.31 
-18 AfterMaxTTotalSpill                                        -0.036  -0.462
-19 SepNovHours                                                -0.092  -0.243
+15 AfterMaxTDays                                              -0.045  -0.432
+16 AfterMaxTTotalSpill                                        -0.01   -0.191
+17 AfterMaxTTotalSpill | Harvest                              -1.95   -2.32 
+18 AfterMaxTTotalSpill                                        -0.03   -0.454
+19 SepNovHours                                                -0.093  -0.246
 20 SepNovHours | Harvest                                      -2.02   -2.39 
-21 SepNovHours                                                 0.108  -0.296
-22 SepNovDays                                                 -0.069  -0.243
-23 SepNovDays | Harvest                                       -1.99   -2.37 
-24 SepNovDays                                                 -0.013  -0.391
-25 SepNovTotalSpill                                           -0.093  -0.248
-26 SepNovTotalSpill | Harvest                                 -2.03   -2.40 
-27 SepNovTotalSpill                                            0.021  -0.353
-28 FallSpillHours                                             -0.06   -0.224
-29 FallSpillHours | Harvest                                   -1.91   -2.26 
-30 FallSpillHours                                              0.09   -0.346
-31 FallSpillDays                                              -0.077  -0.233
-32 FallSpillDays | Harvest                                    -1.97   -2.32 
-33 FallSpillDays                                              -0.026  -0.411
-34 FallTotalSpill                                              0.002  -0.205
+21 SepNovHours                                                 0.11   -0.294
+22 SepNovDays                                                 -0.069  -0.24 
+23 SepNovDays | Harvest                                       -1.99   -2.35 
+24 SepNovDays                                                 -0.021  -0.398
+25 SepNovTotalSpill                                           -0.094  -0.251
+26 SepNovTotalSpill | Harvest                                 -2.03   -2.41 
+27 SepNovTotalSpill                                            0.019  -0.368
+28 FallSpillHours                                             -0.06   -0.22 
+29 FallSpillHours | Harvest                                   -1.90   -2.26 
+30 FallSpillHours                                              0.092  -0.353
+31 FallSpillDays                                              -0.075  -0.226
+32 FallSpillDays | Harvest                                    -1.97   -2.31 
+33 FallSpillDays                                              -0.027  -0.427
+34 FallTotalSpill                                              0.003  -0.204
 35 FallTotalSpill | Harvest                                   -1.94   -2.30 
-36 FallTotalSpill                                             -0.149  -0.53 
-37 SpringSpillHours                                            0.027  -0.147
-38 SpringSpillHours | Harvest                                 -1.92   -2.28 
-39 SpringSpillHours                                           -0.071  -0.456
-40 SpringSpillDays                                             0      -0.183
-41 SpringSpillDays | Harvest                                  -1.94   -2.30 
-42 SpringSpillDays                                            -0.16   -0.54 
-43 SpringTotalSpill                                            0.028  -0.136
-44 SpringTotalSpill | Harvest                                 -1.92   -2.28 
-45 SpringTotalSpill                                           -0.007  -0.397
+36 FallTotalSpill                                             -0.15   -0.532
+37 SpringSpillHours                                            0.024  -0.141
+38 SpringSpillHours | Harvest                                 -1.93   -2.29 
+39 SpringSpillHours                                           -0.07   -0.446
+40 SpringSpillDays                                             0      -0.179
+41 SpringSpillDays | Harvest                                  -1.94   -2.29 
+42 SpringSpillDays                                            -0.156  -0.542
+43 SpringTotalSpill                                            0.022  -0.134
+44 SpringTotalSpill | Harvest                                 -1.93   -2.29 
+45 SpringTotalSpill                                           -0.008  -0.401
 46 Hatchery                                                   -0.855  -1.64 
 47 HarvestOpen                                                -0.13   -0.871
 48 HxOpen                                                     -1.25   -2.08 
@@ -218,51 +218,51 @@ to find out why this is a problem and how to eliminate them.
 59 Predicted closed-yr hatchery return (observed 0.609, n=46)  0.412   0.205
    Upper95 P_gt0     OR  Rhat Divergent
      <dbl> <dbl>  <dbl> <dbl>     <dbl>
- 1   0.062 0.111  0.91   1            1
- 2  -1.67  0      0.133  1            1
- 3   0.5   0.596  1.06   1            0
- 4   0.086 0.183  0.927  1            0
- 5  -1.64  0      0.135  1            0
- 6   0.356 0.417  0.964  1.00         0
- 7   0.077 0.148  0.916  1            0
+ 1   0.061 0.113  0.91   1.00         0
+ 2  -1.67  0      0.133  1            0
+ 3   0.507 0.595  1.06   1.00         0
+ 4   0.088 0.183  0.927  1.00         0
+ 5  -1.64  0      0.136  1            0
+ 6   0.362 0.415  0.964  1            0
+ 7   0.075 0.144  0.916  1            0
  8  -1.65  0      0.135  1            0
- 9   0.365 0.417  0.964  1            0
-10   0.136 0.321  0.96   1            0
-11  -1.60  0      0.141  1            0
-12   0.482 0.525  1.02   1            0
-13   0.11  0.246  0.941  1            0
-14  -1.62  0      0.137  1            0
-15   0.363 0.387  0.951  1            0
-16   0.16  0.457  0.988  1.00         0
-17  -1.60  0      0.143  1            0
-18   0.409 0.432  0.965  1.00         0
-19   0.065 0.115  0.913  1            0
+ 9   0.362 0.412  0.962  1            0
+10   0.139 0.338  0.962  1            1
+11  -1.61  0      0.141  1            1
+12   0.451 0.519  1.01   1            0
+13   0.114 0.255  0.943  1            1
+14  -1.62  0      0.138  1            1
+15   0.363 0.4    0.956  1.00         0
+16   0.161 0.46   0.99   1.00         0
+17  -1.6   0      0.143  1            0
+18   0.434 0.437  0.97   1.00         0
+19   0.061 0.115  0.912  1            0
 20  -1.66  0      0.132  1            0
-21   0.58  0.679  1.11   1            0
-22   0.095 0.21   0.934  1.00         0
-23  -1.63  0      0.136  1            0
-24   0.397 0.46   0.987  1.00         0
-25   0.064 0.117  0.911  1            0
-26  -1.66  0      0.131  1            0
-27   0.43  0.532  1.02   1            0
-28   0.102 0.229  0.942  1.00         1
-29  -1.56  0      0.149  1            1
-30   0.508 0.671  1.09   1            0
-31   0.075 0.162  0.926  1            0
-32  -1.63  0      0.139  1            0
-33   0.372 0.446  0.974  1            0
-34   0.178 0.528  1.00   1            0
-35  -1.60  0      0.143  1            0
-36   0.237 0.214  0.861  1.00         0
-37   0.196 0.635  1.03   1            1
-38  -1.57  0      0.146  1            1
-39   0.353 0.347  0.931  1            0
-40   0.178 0.506  1      1            0
-41  -1.60  0      0.143  1            0
-42   0.261 0.207  0.852  1            0
-43   0.198 0.629  1.03   1            0
-44  -1.56  0      0.146  1            0
-45   0.415 0.479  0.993  1            0
+21   0.593 0.68   1.12   1.00         0
+22   0.094 0.206  0.934  1            0
+23  -1.64  0      0.136  1            0
+24   0.385 0.443  0.98   1.00         0
+25   0.063 0.117  0.91   1            0
+26  -1.67  0      0.131  1            0
+27   0.442 0.529  1.02   1            0
+28   0.102 0.22   0.941  1            0
+29  -1.56  0      0.149  1            0
+30   0.504 0.678  1.10   1            0
+31   0.076 0.165  0.928  1            0
+32  -1.63  0      0.14   1            0
+33   0.37  0.44   0.973  1            0
+34   0.181 0.534  1.00   1.00         3
+35  -1.60  0      0.143  1.00         3
+36   0.245 0.217  0.861  1            0
+37   0.196 0.608  1.02   1.00         0
+38  -1.57  0      0.145  1            0
+39   0.346 0.346  0.932  1            0
+40   0.173 0.508  1      1            0
+41  -1.59  0      0.144  1            0
+42   0.264 0.211  0.855  1.00         0
+43   0.182 0.609  1.02   1.00         0
+44  -1.58  0      0.145  1            0
+45   0.421 0.472  0.992  1.00         0
 46  -0.091 0.014  0.425  1            0
 47   0.57  0.364  0.879  1            0
 48  -0.42  0.002  0.287  1            0

@@ -469,160 +469,16 @@ print(table(Harvest = fish_AB$Harvest_Status, Group = fish_AB$group, useNA = "if
 # =============================================================================
 # MERGE SPILL DATA FOR GROUP B
 # =============================================================================
-# For Model 2 (Group B only), merge spill metrics from the existing
-# analysis_fish_with_harvest_R.csv, which contains spill data for all
-# Wells-interacting fish (2007-2021). The join key is TagCode.
-# For Group B fish with no spill data (outside the spill record years),
-# those fish will be flagged and reported.
+# For Model 2 (Group B only). Spill year assignment and data sources are
+# described in entiat_groupB_spill.R.
 # =============================================================================
 cat("\n--- Merging Spill Data for Group B ---\n")
-
-# First try to load the pre-computed spill data from the existing analysis
-spill_fish_file <- "../analysis_fish_with_harvest_R.csv"
-if (file.exists(spill_fish_file)) {
-  spill_fish_df <- read_csv(spill_fish_file, show_col_types = FALSE) %>%
-    select(TagCode, WellsYear, FallSpillHours, FallTotalSpill,
-           SpringSpillHours, SpringTotalSpill) %>%
-    distinct(TagCode, .keep_all = TRUE)
-
-  cat(sprintf("Loaded pre-computed spill data for %d fish\n", nrow(spill_fish_df)))
-
-  group_b_df <- fish_AB %>%
-    filter(group == "B") %>%
-    left_join(spill_fish_df, by = "TagCode")
-
-  # --- Year-level fallback for fish missing from spill file ---
-  # Covers: (1) fish re-assigned to Group B after reanalysis that weren't in
-  # the original spill file, and (2) return years beyond the spill file's range.
-  if (any(is.na(group_b_df$FallSpillHours))) {
-
-    # Year-level spill from existing file (same value for all fish in a year)
-    yr_spill <- spill_fish_df %>%
-      distinct(WellsYear, .keep_all = TRUE) %>%
-      select(WellsYear, FallSpillHours, FallTotalSpill,
-             SpringSpillHours, SpringTotalSpill)
-
-    # Supplement with recent years from raw spill files
-    spill_new_file <- "../WellsSpill2024-2025.csv"
-    spill_old_file <- "../merged_spill_2000_2024.csv"
-    spill_col      <- "SPILL (KCFS)"
-
-    if (file.exists(spill_new_file)) {
-      new_raw <- read_csv(spill_new_file, show_col_types = FALSE) %>%
-        mutate(Date = as.Date(Date), Month = month(Date), Year = year(Date))
-
-      new_fall <- new_raw %>%
-        filter(Month >= 8, Month <= 11) %>%
-        group_by(Year) %>%
-        summarise(FallSpillHours = sum(.data[[spill_col]] > 0, na.rm = TRUE),
-                  FallTotalSpill = sum(.data[[spill_col]], na.rm = TRUE),
-                  .groups = "drop") %>%
-        mutate(WellsYear = Year + 1) %>% select(-Year)
-
-      new_spring <- new_raw %>%
-        filter(Month >= 1, Month <= 3) %>%
-        group_by(Year) %>%
-        summarise(SpringSpillHours = sum(.data[[spill_col]] > 0, na.rm = TRUE),
-                  SpringTotalSpill = sum(.data[[spill_col]], na.rm = TRUE),
-                  .groups = "drop") %>%
-        rename(WellsYear = Year)
-
-      new_yr <- full_join(new_fall, new_spring, by = "WellsYear")
-
-      # Fill WellsYear 2024 fall spill from merged historical file if available
-      if (file.exists(spill_old_file) && any(is.na(new_yr$FallSpillHours))) {
-        old_raw <- suppressWarnings(
-          read_csv(spill_old_file, show_col_types = FALSE) %>%
-            mutate(DateTime = parse_date_time(DateTime,
-                     orders = c("ymd HM", "ymd HMS", "mdy HM", "mdy HMS")),
-                   Year = year(DateTime), Month = month(DateTime))
-        )
-        old_fall <- old_raw %>%
-          filter(Month >= 8, Month <= 11) %>%
-          group_by(Year) %>%
-          summarise(FallSpillHours = sum(.data[[spill_col]] > 0, na.rm = TRUE),
-                    FallTotalSpill = sum(.data[[spill_col]], na.rm = TRUE),
-                    .groups = "drop") %>%
-          mutate(WellsYear = Year + 1) %>% select(-Year)
-
-        new_yr <- new_yr %>%
-          left_join(old_fall %>% rename(FallSpillHours_old = FallSpillHours,
-                                        FallTotalSpill_old  = FallTotalSpill),
-                    by = "WellsYear") %>%
-          mutate(
-            FallSpillHours = coalesce(FallSpillHours, FallSpillHours_old),
-            FallTotalSpill = coalesce(FallTotalSpill, FallTotalSpill_old)
-          ) %>%
-          select(-FallSpillHours_old, -FallTotalSpill_old)
-      }
-
-      yr_spill <- bind_rows(yr_spill, new_yr) %>%
-        distinct(WellsYear, .keep_all = TRUE)
-    }
-
-    # Fill missing fish using year-level lookup (WellsYear = ReturnYear for fall fish)
-    missing_idx <- is.na(group_b_df$FallSpillHours)
-    group_b_df <- group_b_df %>%
-      left_join(yr_spill %>% rename_with(~ paste0(.x, "_yr"), -WellsYear),
-                by = c("ReturnYear" = "WellsYear")) %>%
-      mutate(
-        FallSpillHours   = coalesce(FallSpillHours,   FallSpillHours_yr),
-        FallTotalSpill   = coalesce(FallTotalSpill,   FallTotalSpill_yr),
-        SpringSpillHours = coalesce(SpringSpillHours, SpringSpillHours_yr),
-        SpringTotalSpill = coalesce(SpringTotalSpill, SpringTotalSpill_yr)
-      ) %>%
-      select(-ends_with("_yr"))
-
-    cat(sprintf("Year-level fallback filled %d fish\n", sum(missing_idx)))
-  }
-
-  n_with_spill <- sum(!is.na(group_b_df$FallSpillHours))
-  n_missing    <- sum(is.na(group_b_df$FallSpillHours))
-  cat(sprintf("Group B fish with spill data:    %d\n", n_with_spill))
-  cat(sprintf("Group B fish without spill data: %d\n", n_missing))
-
-} else {
-  # Compute spill metrics from raw spill data
-  cat("Pre-computed spill file not found; computing from raw spill data...\n")
-
-  spill_raw <- read_csv("../merged_spill_2000_2024.csv", show_col_types = FALSE) %>%
-    mutate(DateTime = parse_date_time(DateTime, orders = c("ymd HM", "ymd HMS",
-                                                            "mdy HM", "mdy HMS")),
-           Year  = year(DateTime),
-           Month = month(DateTime),
-           Day   = day(DateTime))
-
-  spill_col <- "SPILL (KCFS)"
-
-  fall_spill_yr <- spill_raw %>%
-    filter(Month >= 8, Month <= 11) %>%
-    group_by(Year) %>%
-    summarise(FallSpillHours = sum(.data[[spill_col]] > 0, na.rm = TRUE),
-              FallTotalSpill = sum(.data[[spill_col]], na.rm = TRUE),
-              .groups = "drop") %>%
-    mutate(SpillYear = Year + 1)
-
-  spring_spill_yr <- spill_raw %>%
-    filter(Month >= 1, Month <= 3) %>%
-    group_by(Year) %>%
-    summarise(SpringSpillHours = sum(.data[[spill_col]] > 0, na.rm = TRUE),
-              SpringTotalSpill = sum(.data[[spill_col]], na.rm = TRUE),
-              .groups = "drop") %>%
-    rename(SpillYear = Year)
-
-  spill_metrics <- full_join(fall_spill_yr %>% select(-Year),
-                             spring_spill_yr,
-                             by = "SpillYear")
-
-  group_b_df <- fish_AB %>%
-    filter(group == "B") %>%
-    left_join(spill_metrics, by = c("ReturnYear" = "SpillYear"))
-
-  n_with_spill <- sum(!is.na(group_b_df$FallSpillHours))
-  n_missing    <- sum(is.na(group_b_df$FallSpillHours))
-  cat(sprintf("Group B fish with spill data:    %d\n", n_with_spill))
-  cat(sprintf("Group B fish without spill data: %d\n", n_missing))
-}
+source("entiat_groupB_spill.R")
+group_b_df   <- add_groupB_spill(filter(fish_AB, group == "B"))
+n_with_spill <- sum(!is.na(group_b_df$FallSpillHours))
+n_missing    <- sum(is.na(group_b_df$FallSpillHours))
+cat(sprintf("Group B fish with spill data:    %d\n", n_with_spill))
+cat(sprintf("Group B fish without spill data: %d\n", n_missing))
 
 # =============================================================================
 # SAVE ANALYSIS DATASETS

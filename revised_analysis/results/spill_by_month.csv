@@ -1,0 +1,8 @@
+Month,mo,Window,YearsWithSpill,Hours_mean,Hours_min,Hours_max,Days_mean,Days_min,Days_max,Volume_mean,Volume_min,Volume_max,PctWindowVolume
+August,8,Fall,20,499.15,37,634,24.35,12,30,4714.45,487.8,9371.2,90.88
+September,9,Fall,15,12.6,0,109,3,0,11,115.65,0,418.4,2.23
+October,10,Fall,12,6.95,0,27,2.4,0,10,118.15,0,977,2.28
+November,11,Fall,16,16,0,69,4.35,0,12,239.2,0,1145.1,4.61
+January,1,Spring,17,27.55,0,164,5.5,0,18,423.96,0,2945,13.19
+February,2,Spring,16,51.85,0,469,6.1,0,28,947.28,0,10339.1,29.46
+March,3,Spring,20,63.95,1,328,7.3,1,19,1843.84,1.4,17704.2,57.35

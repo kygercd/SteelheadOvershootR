@@ -1,49 +1,49 @@
 Model,Term,Mean,Lower95,Upper95,P_gt0,OR,Rhat,Divergent
-All fish,AfterSummerHours,-0.095,-0.252,0.062,0.111,0.91,1,1
-All fish,AfterSummerHours | Harvest,-2.02,-2.389,-1.668,0,0.133,1,1
-Wild only,AfterSummerHours,0.057,-0.341,0.5,0.596,1.058,1,0
-All fish,AfterSummerDays,-0.076,-0.246,0.086,0.183,0.927,1,0
-All fish,AfterSummerDays | Harvest,-2,-2.378,-1.638,0,0.135,1,0
-Wild only,AfterSummerDays,-0.036,-0.419,0.356,0.417,0.964,1.001,0
-All fish,AfterSummerTotalSpill,-0.087,-0.256,0.077,0.148,0.916,1,0
-All fish,AfterSummerTotalSpill | Harvest,-2.004,-2.368,-1.646,0,0.135,1,0
-Wild only,AfterSummerTotalSpill,-0.037,-0.407,0.365,0.417,0.964,1,0
-All fish,AfterMaxTHours,-0.041,-0.225,0.136,0.321,0.96,1,0
-All fish,AfterMaxTHours | Harvest,-1.961,-2.324,-1.604,0,0.141,1,0
-Wild only,AfterMaxTHours,0.018,-0.403,0.482,0.525,1.018,1,0
-All fish,AfterMaxTDays,-0.061,-0.238,0.11,0.246,0.941,1,0
-All fish,AfterMaxTDays | Harvest,-1.984,-2.36,-1.621,0,0.137,1,0
-Wild only,AfterMaxTDays,-0.05,-0.438,0.363,0.387,0.951,1,0
-All fish,AfterMaxTTotalSpill,-0.012,-0.2,0.16,0.457,0.988,1.001,0
-All fish,AfterMaxTTotalSpill | Harvest,-1.947,-2.307,-1.595,0,0.143,1,0
-Wild only,AfterMaxTTotalSpill,-0.036,-0.462,0.409,0.432,0.965,1.001,0
-All fish,SepNovHours,-0.092,-0.243,0.065,0.115,0.913,1,0
-All fish,SepNovHours | Harvest,-2.022,-2.39,-1.66,0,0.132,1,0
-Wild only,SepNovHours,0.108,-0.296,0.58,0.679,1.114,1,0
-All fish,SepNovDays,-0.069,-0.243,0.095,0.21,0.934,1.001,0
-All fish,SepNovDays | Harvest,-1.993,-2.37,-1.632,0,0.136,1,0
-Wild only,SepNovDays,-0.013,-0.391,0.397,0.46,0.987,1.001,0
-All fish,SepNovTotalSpill,-0.093,-0.248,0.064,0.117,0.911,1,0
-All fish,SepNovTotalSpill | Harvest,-2.029,-2.405,-1.658,0,0.131,1,0
-Wild only,SepNovTotalSpill,0.021,-0.353,0.43,0.532,1.021,1,0
-All fish,FallSpillHours,-0.06,-0.224,0.102,0.229,0.942,1.001,1
-All fish,FallSpillHours | Harvest,-1.906,-2.263,-1.555,0,0.149,1,1
-Wild only,FallSpillHours,0.09,-0.346,0.508,0.671,1.094,1,0
-All fish,FallSpillDays,-0.077,-0.233,0.075,0.162,0.926,1,0
-All fish,FallSpillDays | Harvest,-1.971,-2.32,-1.632,0,0.139,1,0
-Wild only,FallSpillDays,-0.026,-0.411,0.372,0.446,0.974,1,0
-All fish,FallTotalSpill,0.002,-0.205,0.178,0.528,1.002,1,0
-All fish,FallTotalSpill | Harvest,-1.943,-2.296,-1.598,0,0.143,1,0
-Wild only,FallTotalSpill,-0.149,-0.53,0.237,0.214,0.861,1.001,0
-All fish,SpringSpillHours,0.027,-0.147,0.196,0.635,1.028,1,1
-All fish,SpringSpillHours | Harvest,-1.924,-2.279,-1.572,0,0.146,1,1
-Wild only,SpringSpillHours,-0.071,-0.456,0.353,0.347,0.931,1,0
-All fish,SpringSpillDays,0,-0.183,0.178,0.506,1,1,0
-All fish,SpringSpillDays | Harvest,-1.942,-2.298,-1.597,0,0.143,1,0
-Wild only,SpringSpillDays,-0.16,-0.54,0.261,0.207,0.852,1,0
-All fish,SpringTotalSpill,0.028,-0.136,0.198,0.629,1.028,1,0
-All fish,SpringTotalSpill | Harvest,-1.921,-2.284,-1.562,0,0.146,1,0
-Wild only,SpringTotalSpill,-0.007,-0.397,0.415,0.479,0.993,1,0
+All fish,AfterSummerHours,-0.094,-0.251,0.061,0.113,0.91,1.001,0
+All fish,AfterSummerHours | Harvest,-2.018,-2.381,-1.67,0,0.133,1,0
+Wild only,AfterSummerHours,0.058,-0.335,0.507,0.595,1.059,1.001,0
+All fish,AfterSummerDays,-0.075,-0.241,0.088,0.183,0.927,1.001,0
+All fish,AfterSummerDays | Harvest,-1.999,-2.359,-1.644,0,0.136,1,0
+Wild only,AfterSummerDays,-0.036,-0.412,0.362,0.415,0.964,1,0
+All fish,AfterSummerTotalSpill,-0.087,-0.259,0.075,0.144,0.916,1,0
+All fish,AfterSummerTotalSpill | Harvest,-2.003,-2.366,-1.647,0,0.135,1,0
+Wild only,AfterSummerTotalSpill,-0.038,-0.418,0.362,0.412,0.962,1,0
+All fish,AfterMaxTHours,-0.039,-0.227,0.139,0.338,0.962,1,1
+All fish,AfterMaxTHours | Harvest,-1.958,-2.314,-1.613,0,0.141,1,1
+Wild only,AfterMaxTHours,0.015,-0.391,0.451,0.519,1.015,1,0
+All fish,AfterMaxTDays,-0.058,-0.238,0.114,0.255,0.943,1,1
+All fish,AfterMaxTDays | Harvest,-1.983,-2.357,-1.619,0,0.138,1,1
+Wild only,AfterMaxTDays,-0.045,-0.432,0.363,0.4,0.956,1.001,0
+All fish,AfterMaxTTotalSpill,-0.01,-0.191,0.161,0.46,0.99,1.001,0
+All fish,AfterMaxTTotalSpill | Harvest,-1.948,-2.316,-1.6,0,0.143,1,0
+Wild only,AfterMaxTTotalSpill,-0.03,-0.454,0.434,0.437,0.97,1.001,0
+All fish,SepNovHours,-0.093,-0.246,0.061,0.115,0.912,1,0
+All fish,SepNovHours | Harvest,-2.021,-2.388,-1.663,0,0.132,1,0
+Wild only,SepNovHours,0.11,-0.294,0.593,0.68,1.116,1.001,0
+All fish,SepNovDays,-0.069,-0.24,0.094,0.206,0.934,1,0
+All fish,SepNovDays | Harvest,-1.993,-2.353,-1.642,0,0.136,1,0
+Wild only,SepNovDays,-0.021,-0.398,0.385,0.443,0.98,1.001,0
+All fish,SepNovTotalSpill,-0.094,-0.251,0.063,0.117,0.91,1,0
+All fish,SepNovTotalSpill | Harvest,-2.03,-2.409,-1.668,0,0.131,1,0
+Wild only,SepNovTotalSpill,0.019,-0.368,0.442,0.529,1.02,1,0
+All fish,FallSpillHours,-0.06,-0.22,0.102,0.22,0.941,1,0
+All fish,FallSpillHours | Harvest,-1.903,-2.258,-1.56,0,0.149,1,0
+Wild only,FallSpillHours,0.092,-0.353,0.504,0.678,1.096,1,0
+All fish,FallSpillDays,-0.075,-0.226,0.076,0.165,0.928,1,0
+All fish,FallSpillDays | Harvest,-1.969,-2.314,-1.628,0,0.14,1,0
+Wild only,FallSpillDays,-0.027,-0.427,0.37,0.44,0.973,1,0
+All fish,FallTotalSpill,0.003,-0.204,0.181,0.534,1.003,1.001,3
+All fish,FallTotalSpill | Harvest,-1.943,-2.299,-1.601,0,0.143,1.001,3
+Wild only,FallTotalSpill,-0.15,-0.532,0.245,0.217,0.861,1,0
+All fish,SpringSpillHours,0.024,-0.141,0.196,0.608,1.024,1.001,0
+All fish,SpringSpillHours | Harvest,-1.928,-2.292,-1.573,0,0.145,1,0
+Wild only,SpringSpillHours,-0.07,-0.446,0.346,0.346,0.932,1,0
+All fish,SpringSpillDays,0,-0.179,0.173,0.508,1,1,0
+All fish,SpringSpillDays | Harvest,-1.939,-2.293,-1.592,0,0.144,1,0
+Wild only,SpringSpillDays,-0.156,-0.542,0.264,0.211,0.855,1.001,0
+All fish,SpringTotalSpill,0.022,-0.134,0.182,0.609,1.023,1.001,0
+All fish,SpringTotalSpill | Harvest,-1.928,-2.292,-1.579,0,0.145,1,0
+Wild only,SpringTotalSpill,-0.008,-0.401,0.421,0.472,0.992,1.001,0
 B1 origin x harvest,Hatchery,-0.855,-1.645,-0.091,0.014,0.425,1,0
 B1 origin x harvest,HarvestOpen,-0.13,-0.871,0.57,0.364,0.879,1,0
 B1 origin x harvest,HxOpen,-1.249,-2.079,-0.42,0.002,0.287,1,0
