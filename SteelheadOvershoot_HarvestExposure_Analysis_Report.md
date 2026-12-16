@@ -58,7 +58,7 @@ The study focused on steelhead from the Wenatchee and Entiat River basins that w
 
 **Fish Detection Data**: PIT-tag detection records for 9,688 steelhead that overshot their natal tributaries and were detected at Wells Dam (2001–2025) were obtained from the Columbia Basin PIT Tag Information System (PTAGIS). Detection sites were classified by geographic zone relative to Wells Dam using an updated site classification that correctly assigned NAU (Upper Nason Creek) to the downstream zone.
 
-**Spill Data**: Hourly spill discharge measurements (KCFS) at Wells Dam from 2000–2024 were obtained from Columbia River DART (Data Access in Real Time).
+**Spill Data**: Hourly spill discharge measurements (KCFS) at Wells Dam from 2000–2024 were obtained from the U.S. Army Corps of Engineers (USACE) water quality database (station WELW).
 
 **Rear Type and Harvest Status**: Fish rearing origin (hatchery or wild) was obtained from PTAGIS mark records. Annual harvest status for the study area was compiled from Washington Department of Fish and Wildlife regulations, with harvest open 2000–2015 and 2024–2025, and closed 2016–2023.
 
@@ -383,4 +383,4 @@ WDFW (Washington Department of Fish and Wildlife). 2024. Steelhead management in
 
 *Statistical software: R 4.3.2, brms 2.21 (Stan backend)*
 
-*Data sources: PTAGIS, Columbia River DART, WDFW*
+*Data sources: PTAGIS, USACE, WDFW*

@@ -7,12 +7,14 @@
 #   Rscript revised_analysis/R/03_prep_analysis_data.R all_overshoot_fish_2001_2025.csv \
 #     SteelheadOvershootCensoredTags.csv OvershootRearType.csv site_classifications.csv out.csv
 # it reproduces analysis_fish_with_harvest_R.csv exactly.
+# The corrected files use the spill file from step 0; the original files use the original one.
 # Run from the repository root.
 args <- commandArgs(trailingOnly = TRUE)
 if (length(args) == 0) args <- file.path("revised_analysis/data", c(
   "all_overshoot_fish_corrected.csv", "censored_tags_corrected.csv",
   "OvershootRearType_corrected.csv", "site_classifications_corrected.csv",
-  "analysis_fish_corrected.csv"))
+  "analysis_fish_corrected.csv", "merged_spill_corrected.csv.gz"))
+spill_csv <- if (length(args) >= 6) args[6] else "merged_spill_2000_2024.csv"
 ###############################################################################
 # Full Hierarchical Analysis for Steelhead Overshoot (2000-2024) - R Version
 # Analyzes Fall (Aug-Nov) and Spring (Jan-Mar) spill effects.
@@ -94,7 +96,7 @@ rear_type_df <- read_csv(args[3], show_col_types = FALSE) %>%
 harvest_df <- read_csv("Harvest_Open_Closed.csv", show_col_types = FALSE)
 
 # Load spill data
-spill_data <- read_csv("merged_spill_2000_2024.csv", show_col_types = FALSE) %>%
+spill_data <- read_csv(spill_csv, show_col_types = FALSE) %>%
   mutate(DateTime = as_datetime(DateTime))
 
 # Load site classifications

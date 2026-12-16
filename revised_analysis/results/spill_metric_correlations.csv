@@ -1,0 +1,7 @@
+Metric,FallHours,FallDays,FallVolume,SpringHours,SpringDays,SpringVolume
+FallHours,1,0.48,0.69,-0.11,-0.1,-0.1
+FallDays,0.48,1,0.7,-0.17,0.03,-0.29
+FallVolume,0.69,0.7,1,-0.1,0.03,-0.17
+SpringHours,-0.11,-0.17,-0.1,1,0.93,0.84
+SpringDays,-0.1,0.03,0.03,0.93,1,0.64
+SpringVolume,-0.1,-0.29,-0.17,0.84,0.64,1

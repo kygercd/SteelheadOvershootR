@@ -1,0 +1,40 @@
+Model,Term,Mean,Lower95,Upper95,P_gt0,OR,Rhat,Divergent,sd_year
+All fish: Base,spill_std,-0.189,-0.403,0.021,0.038,0.828,1.001,0,0.554
+All fish: Base,HarvestExposure,-2.102,-2.494,-1.729,0,0.122,1,0,0.554
+Wild only: Base,spill_std,0.066,-0.356,0.473,0.638,1.069,1,0,0.296
+All fish: TempAugSep,spill_std,-0.325,-0.502,-0.136,0.002,0.722,1,0,0.278
+All fish: TempAugSep,HarvestExposure,-2.074,-2.433,-1.721,0,0.126,1,0,0.278
+All fish: TempAugSep,temp_std,-0.41,-0.622,-0.18,0.001,0.664,1.001,0,0.278
+Wild only: TempAugSep,spill_std,0.192,-0.376,0.755,0.752,1.211,1.001,0,0.303
+Wild only: TempAugSep,temp_std,0.183,-0.36,0.728,0.744,1.201,1,0,0.303
+All fish: TempMax,spill_std,-0.27,-0.47,-0.06,0.007,0.764,1,0,0.424
+All fish: TempMax,HarvestExposure,-2.097,-2.466,-1.73,0,0.123,1,0,0.424
+All fish: TempMax,temp_std,-0.305,-0.57,-0.028,0.017,0.737,1.001,0,0.424
+Wild only: TempMax,spill_std,0.201,-0.31,0.672,0.793,1.222,1,0,0.286
+Wild only: TempMax,temp_std,0.213,-0.268,0.681,0.813,1.238,1,0,0.286
+All fish: Count,spill_std,-0.226,-0.425,-0.017,0.018,0.798,1,0,0.485
+All fish: Count,HarvestExposure,-2.205,-2.615,-1.805,0,0.11,1,0,0.485
+All fish: Count,count_std,0.219,-0.119,0.509,0.914,1.245,1.001,0,0.485
+Wild only: Count,spill_std,0.038,-0.411,0.472,0.576,1.038,1,0,0.315
+Wild only: Count,count_std,0.085,-0.358,0.516,0.658,1.089,1,0,0.315
+All fish: TempAugSep_Count,spill_std,-0.338,-0.507,-0.162,0,0.714,1,1,0.228
+All fish: TempAugSep_Count,HarvestExposure,-2.17,-2.562,-1.795,0,0.114,1.001,1,0.228
+All fish: TempAugSep_Count,temp_std,-0.369,-0.578,-0.159,0.002,0.692,1.001,1,0.228
+All fish: TempAugSep_Count,count_std,0.145,-0.086,0.356,0.91,1.156,1,1,0.228
+Wild only: TempAugSep_Count,spill_std,0.161,-0.439,0.754,0.703,1.175,1,0,0.331
+Wild only: TempAugSep_Count,temp_std,0.185,-0.39,0.739,0.748,1.203,1,0,0.331
+Wild only: TempAugSep_Count,count_std,0.089,-0.366,0.524,0.662,1.093,1.001,0,0.331
+B2 origin x harvest + origin trend: Base,Hatchery,-1.427,-2.28,-0.583,0,0.24,1,0,0.232
+B2 origin x harvest + origin trend: Base,HarvestOpen,0.28,-0.61,1.139,0.74,1.324,1,0,0.232
+B2 origin x harvest + origin trend: Base,HxOpen,-0.457,-1.421,0.508,0.182,0.633,1.001,0,0.232
+B2 origin x harvest + origin trend: Base,year_c,0.553,-0.424,1.55,0.865,1.738,1,0,0.232
+B2 origin x harvest + origin trend: Base,Hxyr,1.281,0.248,2.322,0.992,3.601,1,0,0.232
+B2 origin x harvest + origin trend: Base,"Harvest effect, hatchery fish",-0.177,-1.089,0.65,0.355,0.838,NA,NA,NA
+B2 origin x harvest + origin trend: TempAugSep_Count,Hatchery,-1.349,-2.182,-0.514,0,0.259,1,0,0.128
+B2 origin x harvest + origin trend: TempAugSep_Count,HarvestOpen,0.004,-0.899,0.883,0.51,1.004,1,0,0.128
+B2 origin x harvest + origin trend: TempAugSep_Count,HxOpen,-0.623,-1.582,0.339,0.106,0.536,1,0,0.128
+B2 origin x harvest + origin trend: TempAugSep_Count,year_c,0.688,-0.297,1.674,0.913,1.99,1,0,0.128
+B2 origin x harvest + origin trend: TempAugSep_Count,Hxyr,1.072,0.02,2.111,0.977,2.922,1,0,0.128
+B2 origin x harvest + origin trend: TempAugSep_Count,temp_std,-0.083,-0.261,0.097,0.176,0.921,1,0,0.128
+B2 origin x harvest + origin trend: TempAugSep_Count,count_std,0.205,-0.012,0.424,0.97,1.227,1,0,0.128
+B2 origin x harvest + origin trend: TempAugSep_Count,"Harvest effect, hatchery fish",-0.62,-1.5,0.234,0.077,0.538,NA,NA,NA

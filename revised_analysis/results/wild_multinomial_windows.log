@@ -22,49 +22,43 @@ to find out why this is a problem and how to eliminate them.
 2: Examine the pairs() plot to diagnose sampling problems
  
 3: There were 1 divergent transitions after warmup. Increasing adapt_delta above 0.95 may help. See http://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup 
-4: There were 1 divergent transitions after warmup. See
-https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
-to find out why this is a problem and how to eliminate them. 
-5: Examine the pairs() plot to diagnose sampling problems
- 
-6: There were 1 divergent transitions after warmup. Increasing adapt_delta above 0.95 may help. See http://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup 
       Outcome  Effect     Mean HDI_lo HDI_hi  P_gt0                Window   n
-1  Downstream   Spill  0.12375 -0.367  0.669 0.6727      AfterSummerHours 204
-2  Downstream Harvest  0.19009 -0.930  1.342 0.6263      AfterSummerHours 204
-3       Above   Spill -0.36412 -1.196  0.494 0.1968      AfterSummerHours 204
-4       Above Harvest -0.60625 -2.031  0.886 0.2052      AfterSummerHours 204
-5  Downstream   Spill  0.03561 -0.508  0.592 0.5510       AfterSummerDays 204
-6  Downstream Harvest  0.06292 -1.139  1.324 0.5403       AfterSummerDays 204
-7       Above   Spill -0.26865 -1.078  0.504 0.2494       AfterSummerDays 204
-8       Above Harvest -0.53845 -2.047  0.967 0.2370       AfterSummerDays 204
-9  Downstream   Spill  0.16795 -0.385  0.721 0.7211 AfterSummerTotalSpill 204
-10 Downstream Harvest  0.26919 -0.907  1.503 0.6665 AfterSummerTotalSpill 204
-11      Above   Spill -0.14473 -0.977  0.639 0.3668 AfterSummerTotalSpill 204
-12      Above Harvest -0.39496 -1.944  1.141 0.3045 AfterSummerTotalSpill 204
-13 Downstream   Spill -0.00592 -0.393  0.361 0.4767        AfterMaxTHours 204
-14 Downstream Harvest -0.00715 -0.820  0.808 0.5003        AfterMaxTHours 204
-15      Above   Spill -0.45738 -1.159  0.198 0.0827        AfterMaxTHours 204
-16      Above Harvest -0.32806 -1.514  0.849 0.2926        AfterMaxTHours 204
-17 Downstream   Spill -0.00614 -0.459  0.458 0.4903         AfterMaxTDays 204
-18 Downstream Harvest  0.00189 -1.005  1.044 0.5066         AfterMaxTDays 204
-19      Above   Spill -0.41328 -1.120  0.281 0.1212         AfterMaxTDays 204
-20      Above Harvest -0.57684 -1.941  0.750 0.1977         AfterMaxTDays 204
-21 Downstream   Spill -0.04222 -0.450  0.336 0.4098   AfterMaxTTotalSpill 204
-22 Downstream Harvest -0.01670 -0.866  0.830 0.4836   AfterMaxTTotalSpill 204
-23      Above   Spill -0.50946 -1.206  0.185 0.0663   AfterMaxTTotalSpill 204
-24      Above Harvest -0.49015 -1.742  0.709 0.2213   AfterMaxTTotalSpill 204
-25 Downstream   Spill  0.06229 -0.415  0.533 0.5883           SepNovHours 204
-26 Downstream Harvest  0.10237 -0.967  1.126 0.5809           SepNovHours 204
-27      Above   Spill -0.65380 -1.699  0.291 0.0902           SepNovHours 204
-28      Above Harvest -0.74657 -2.129  0.643 0.1430           SepNovHours 204
-29 Downstream   Spill -0.04441 -0.566  0.460 0.4224            SepNovDays 204
-30 Downstream Harvest -0.04054 -1.208  1.130 0.4718            SepNovDays 204
-31      Above   Spill -0.50076 -1.330  0.304 0.1069            SepNovDays 204
-32      Above Harvest -0.74901 -2.232  0.671 0.1575            SepNovDays 204
-33 Downstream   Spill  0.13196 -0.440  0.729 0.6697      SepNovTotalSpill 204
-34 Downstream Harvest  0.24676 -1.011  1.562 0.6447      SepNovTotalSpill 204
-35      Above   Spill -0.41411 -1.315  0.440 0.1773      SepNovTotalSpill 204
-36      Above Harvest -0.70986 -2.262  0.800 0.1841      SepNovTotalSpill 204
+1  Downstream   Spill  0.12377 -0.387  0.650 0.6711      AfterSummerHours 204
+2  Downstream Harvest  0.19851 -0.910  1.350 0.6317      AfterSummerHours 204
+3       Above   Spill -0.35527 -1.214  0.434 0.2074      AfterSummerHours 204
+4       Above Harvest -0.58990 -2.070  0.861 0.2091      AfterSummerHours 204
+5  Downstream   Spill  0.02478 -0.517  0.563 0.5319       AfterSummerDays 204
+6  Downstream Harvest  0.03781 -1.203  1.196 0.5235       AfterSummerDays 204
+7       Above   Spill -0.27735 -1.102  0.475 0.2411       AfterSummerDays 204
+8       Above Harvest -0.54193 -2.030  0.976 0.2390       AfterSummerDays 204
+9  Downstream   Spill  0.15888 -0.394  0.706 0.7053 AfterSummerTotalSpill 204
+10 Downstream Harvest  0.26205 -0.954  1.454 0.6649 AfterSummerTotalSpill 204
+11      Above   Spill -0.15887 -0.943  0.622 0.3465 AfterSummerTotalSpill 204
+12      Above Harvest -0.42231 -1.896  1.105 0.2886 AfterSummerTotalSpill 204
+13 Downstream   Spill -0.00603 -0.379  0.389 0.4838        AfterMaxTHours 204
+14 Downstream Harvest -0.01374 -0.861  0.800 0.4926        AfterMaxTHours 204
+15      Above   Spill -0.46039 -1.122  0.243 0.0848        AfterMaxTHours 204
+16      Above Harvest -0.32877 -1.511  0.864 0.2896        AfterMaxTHours 204
+17 Downstream   Spill -0.01533 -0.463  0.433 0.4720         AfterMaxTDays 204
+18 Downstream Harvest -0.00244 -0.969  1.040 0.4990         AfterMaxTDays 204
+19      Above   Spill -0.42042 -1.105  0.282 0.1158         AfterMaxTDays 204
+20      Above Harvest -0.57793 -1.899  0.731 0.1902         AfterMaxTDays 204
+21 Downstream   Spill -0.04983 -0.463  0.336 0.4002   AfterMaxTTotalSpill 204
+22 Downstream Harvest -0.01881 -0.866  0.833 0.4855   AfterMaxTTotalSpill 204
+23      Above   Spill -0.51657 -1.200  0.183 0.0624   AfterMaxTTotalSpill 204
+24      Above Harvest -0.48841 -1.697  0.769 0.2126   AfterMaxTTotalSpill 204
+25 Downstream   Spill  0.05722 -0.400  0.536 0.5790           SepNovHours 204
+26 Downstream Harvest  0.09875 -0.858  1.185 0.5740           SepNovHours 204
+27      Above   Spill -0.66179 -1.694  0.264 0.0819           SepNovHours 204
+28      Above Harvest -0.74832 -2.139  0.668 0.1478           SepNovHours 204
+29 Downstream   Spill -0.06322 -0.544  0.452 0.3962            SepNovDays 204
+30 Downstream Harvest -0.07482 -1.218  1.070 0.4514            SepNovDays 204
+31      Above   Spill -0.50985 -1.318  0.271 0.1021            SepNovDays 204
+32      Above Harvest -0.75626 -2.170  0.725 0.1548            SepNovDays 204
+33 Downstream   Spill  0.11059 -0.449  0.675 0.6408      SepNovTotalSpill 204
+34 Downstream Harvest  0.21253 -1.089  1.422 0.6306      SepNovTotalSpill 204
+35      Above   Spill -0.43687 -1.328  0.456 0.1636      SepNovTotalSpill 204
+36      Above Harvest -0.72423 -2.378  0.778 0.1751      SepNovTotalSpill 204
    max_Rhat divergent
 1         1         0
 2         1         0
@@ -74,10 +68,10 @@ to find out why this is a problem and how to eliminate them.
 6         1         0
 7         1         0
 8         1         0
-9         1         1
-10        1         1
-11        1         1
-12        1         1
+9         1         0
+10        1         0
+11        1         0
+12        1         0
 13        1         0
 14        1         0
 15        1         0
@@ -86,14 +80,14 @@ to find out why this is a problem and how to eliminate them.
 18        1         0
 19        1         0
 20        1         0
-21        1         1
-22        1         1
-23        1         1
-24        1         1
-25        1         0
-26        1         0
-27        1         0
-28        1         0
+21        1         0
+22        1         0
+23        1         0
+24        1         0
+25        1         1
+26        1         1
+27        1         1
+28        1         1
 29        1         0
 30        1         0
 31        1         0
@@ -103,4 +97,3 @@ to find out why this is a problem and how to eliminate them.
 35        1         0
 36        1         0
 DONE
-exit 0

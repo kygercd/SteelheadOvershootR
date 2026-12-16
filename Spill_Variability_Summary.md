@@ -167,6 +167,6 @@ The Bayesian hierarchical model accounts for this variability through standardiz
 
 *Analysis conducted March 2026*
 
-*Data source: Columbia River DART hourly spill records, Wells Dam (WELW), 2000–2024*
+*Data source: USACE hourly spill records, Wells Dam (WELW), 2000–2024*
 
 *Statistical software: R 4.3.2 with ggplot2, tidyverse, patchwork*

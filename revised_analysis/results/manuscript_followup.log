@@ -1,0 +1,161 @@
+Fish: 1653  wild: 185  wild Entiat: 164 
+15:01:13 Fitting A FallHours 
+15:02:58 Fitting A SpringHours 
+15:03:56 Fitting C Joint Hours 
+15:04:56 Fitting A FallDays 
+15:05:52 Fitting A SpringDays 
+15:06:47 Fitting C Joint Days 
+15:07:47 Fitting A FallVolume 
+15:08:47 Fitting A SpringVolume 
+15:09:43 Fitting C Joint Volume 
+15:10:51 Fitting C No spill 
+15:11:40 Fitting B Wild population only 
+15:11:47 Fitting B Wild FallHours 
+15:11:54 Fitting B Wild SpringHours 
+15:12:01 Fitting B Wild FallDays 
+15:12:08 Fitting B Wild SpringDays 
+15:12:15 Fitting B Wild FallVolume 
+15:12:22 Fitting B Wild SpringVolume 
+15:12:30 Fitting D SepNov volume without 2005 
+15:13:03 Fitting E FallDays 2010-2024 
+15:13:31 Fitting E Wild FallDays no population term 
+# A tibble: 60 × 9
+   Model                              Term                 N     Mean  Lower95
+   <chr>                              <chr>            <int>    <dbl>    <dbl>
+ 1 A FallHours                        FallHours         1653 -0.188   -0.400  
+ 2 A FallHours                        HarvestExposure   1653 -2.10    -2.49   
+ 3 A FallHours                        sigma_year        1653  0.555    0.327  
+ 4 A SpringHours                      SpringHours       1653  0.0842  -0.147  
+ 5 A SpringHours                      HarvestExposure   1653 -2.15    -2.54   
+ 6 A SpringHours                      sigma_year        1653  0.634    0.395  
+ 7 C Joint Hours                      FallHours         1653 -0.175   -0.396  
+ 8 C Joint Hours                      SpringHours       1653  0.0393  -0.187  
+ 9 C Joint Hours                      HarvestExposure   1653 -2.09    -2.49   
+10 C Joint Hours                      sigma_year        1653  0.577    0.341  
+11 A FallDays                         FallDays          1653 -0.219   -0.444  
+12 A FallDays                         HarvestExposure   1653 -2.22    -2.61   
+13 A FallDays                         sigma_year        1653  0.538    0.307  
+14 A SpringDays                       SpringDays        1653  0.0753  -0.189  
+15 A SpringDays                       HarvestExposure   1653 -2.15    -2.55   
+16 A SpringDays                       sigma_year        1653  0.642    0.399  
+17 C Joint Days                       FallDays          1653 -0.217   -0.448  
+18 C Joint Days                       SpringDays        1653  0.0630  -0.178  
+19 C Joint Days                       HarvestExposure   1653 -2.20    -2.59   
+20 C Joint Days                       sigma_year        1653  0.561    0.318  
+21 A FallVolume                       FallVolume        1653 -0.0348  -0.370  
+22 A FallVolume                       HarvestExposure   1653 -2.17    -2.57   
+23 A FallVolume                       sigma_year        1653  0.646    0.407  
+24 A SpringVolume                     SpringVolume      1653  0.0207  -0.197  
+25 A SpringVolume                     HarvestExposure   1653 -2.17    -2.56   
+26 A SpringVolume                     sigma_year        1653  0.645    0.395  
+27 C Joint Volume                     FallVolume        1653 -0.0298  -0.369  
+28 C Joint Volume                     SpringVolume      1653  0.0187  -0.208  
+29 C Joint Volume                     HarvestExposure   1653 -2.16    -2.56   
+30 C Joint Volume                     sigma_year        1653  0.667    0.411  
+31 C No spill                         HarvestExposure   1653 -2.17    -2.56   
+32 C No spill                         sigma_year        1653  0.622    0.390  
+33 B Wild population only             Entiat             185  0.00423 -0.990  
+34 B Wild population only             sigma_year         185  0.278    0.0121 
+35 B Wild FallHours                   FallHours          185  0.0629  -0.355  
+36 B Wild FallHours                   Entiat             185  0.00992 -0.960  
+37 B Wild FallHours                   sigma_year         185  0.301    0.0117 
+38 B Wild SpringHours                 SpringHours        185 -0.0570  -0.429  
+39 B Wild SpringHours                 Entiat             185  0.0377  -0.952  
+40 B Wild SpringHours                 sigma_year         185  0.292    0.0115 
+41 B Wild FallDays                    FallDays           185 -0.0388  -0.421  
+42 B Wild FallDays                    Entiat             185  0.0111  -0.989  
+43 B Wild FallDays                    sigma_year         185  0.305    0.0128 
+44 B Wild SpringDays                  SpringDays         185 -0.151   -0.534  
+45 B Wild SpringDays                  Entiat             185  0.0524  -0.975  
+46 B Wild SpringDays                  sigma_year         185  0.277    0.0124 
+47 B Wild FallVolume                  FallVolume         185 -0.155   -0.530  
+48 B Wild FallVolume                  Entiat             185  0.0476  -0.931  
+49 B Wild FallVolume                  sigma_year         185  0.295    0.0123 
+50 B Wild SpringVolume                SpringVolume       185  0.00596 -0.375  
+51 B Wild SpringVolume                Entiat             185  0.00597 -1.01   
+52 B Wild SpringVolume                sigma_year         185  0.303    0.0136 
+53 D SepNov volume without 2005       SepNovTotalSpill  1549 -0.214   -0.468  
+54 D SepNov volume without 2005       HarvestExposure   1549 -2.24    -2.64   
+55 D SepNov volume without 2005       sigma_year        1549  0.539    0.303  
+56 E FallDays 2010-2024               FallDays          1050 -0.0771  -0.234  
+57 E FallDays 2010-2024               HarvestExposure   1050 -1.97    -2.33   
+58 E FallDays 2010-2024               sigma_year        1050  0.137    0.00598
+59 E Wild FallDays no population term FallDays           185 -0.0366  -0.413  
+60 E Wild FallDays no population term sigma_year         185  0.302    0.0140 
+   Upper95  P_gt0  Rhat Divergent
+     <dbl>  <dbl> <dbl>     <dbl>
+ 1  0.0255 0.0416 1.00          0
+ 2 -1.72   0      1.00          0
+ 3  0.881  1      1.00          0
+ 4  0.327  0.762  1.00          0
+ 5 -1.75   0      1.00          0
+ 6  0.976  1      1.00          0
+ 7  0.0442 0.058  1.00          0
+ 8  0.280  0.623  1.00          0
+ 9 -1.70   0      1.00          0
+10  0.927  1      1.00          0
+11  0.0147 0.0329 1.00          0
+12 -1.84   0      1.00          0
+13  0.865  1      1.00          0
+14  0.349  0.719  1.00          0
+15 -1.76   0      1.000         0
+16  0.988  1      1.00          0
+17  0.0217 0.0369 1.00          0
+18  0.325  0.689  1.00          0
+19 -1.82   0      1.00          0
+20  0.904  1      1.00          0
+21  0.299  0.418  1.00          0
+22 -1.79   0      1.00          0
+23  0.993  1      1.00          0
+24  0.245  0.568  1.00          0
+25 -1.78   0      1.00          0
+26  1.01   1      1.00          0
+27  0.311  0.429  1.00          0
+28  0.251  0.557  1.00          0
+29 -1.78   0      1.00          0
+30  1.04   1      1.00          0
+31 -1.80   0      1.00          0
+32  0.956  1      1.00          0
+33  0.914  0.515  1.000         0
+34  0.788  1      1.00          0
+35  0.471  0.631  1.00          0
+36  0.942  0.516  1.00          0
+37  0.858  1      1.00          0
+38  0.356  0.371  1.00          0
+39  0.949  0.540  1.00          0
+40  0.823  1      1.00          0
+41  0.346  0.420  1.00          0
+42  0.932  0.519  1.00          0
+43  0.854  1      1.00          0
+44  0.260  0.214  1.00          0
+45  1.02   0.552  1.00          0
+46  0.803  1      1.00          0
+47  0.231  0.206  1.00          0
+48  0.982  0.551  1.000         0
+49  0.829  1      1.00          0
+50  0.429  0.498  1.000         0
+51  0.974  0.515  1.00          0
+52  0.859  1      1.000         0
+53  0.0487 0.0525 1.00          0
+54 -1.85   0      1.00          0
+55  0.880  1      1.00          0
+56  0.0722 0.163  1.00          0
+57 -1.63   0      1.00          0
+58  0.383  1      1.00          0
+59  0.349  0.418  1.00          0
+60  0.853  1      1.00          0
+# A tibble: 10 × 7
+   Model          elpd_diff se_diff elpd_loo se_elpd_loo p_loo max_pareto_k
+   <chr>              <dbl>   <dbl>    <dbl>       <dbl> <dbl>        <dbl>
+ 1 C No spill         0       0        -820.        21.8  14.5        0.355
+ 2 A FallDays        -0.190   1.20     -820.        21.9  14.2        0.329
+ 3 A SpringDays      -0.416   0.455    -821.        21.9  15.2        0.321
+ 4 A SpringVolume    -0.433   0.208    -821.        21.9  15.1        0.295
+ 5 A FallVolume      -0.477   0.191    -821.        21.9  15.2        0.311
+ 6 C Joint Days      -0.487   1.23     -821.        21.9  14.8        0.347
+ 7 A SpringHours     -0.604   0.619    -821.        21.9  15.3        0.318
+ 8 A FallHours       -0.643   1.73     -821.        22.0  14.7        0.300
+ 9 C Joint Volume    -0.849   0.318    -821.        21.9  15.7        0.312
+10 C Joint Hours     -1.16    1.69     -821.        22.0  15.5        0.350
+
+DONE

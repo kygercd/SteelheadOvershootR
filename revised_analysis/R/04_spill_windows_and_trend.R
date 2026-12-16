@@ -16,8 +16,10 @@
 suppressMessages({library(brms); library(tidyverse); library(lubridate); library(posterior)})
 set.seed(42)
 setwd(Sys.getenv("OVERSHOOT_ROOT", "."))  # run from the repository root
-# Usage: Rscript revised_analysis/R/04_spill_windows_and_trend.R [analysis_csv] [label]
-#   Default: corrected data set, label "corrected".
+# Usage: Rscript revised_analysis/R/04_spill_windows_and_trend.R [analysis_csv] [label] [first_spill_year]
+#   Default: corrected data set, label "corrected", all spill years.
+#   Years with full downstream array coverage (step 8):
+#     ... revised_analysis/data/analysis_fish_corrected.csv corrected_from2010 2010
 #   Original data set: ... analysis_fish_with_harvest_R.csv original
 #   (the committed "original" results were run before the January-March spring
 #   models were added to the script, so they hold the fall windows and B1-B4 only).
@@ -26,15 +28,18 @@ setwd(Sys.getenv("OVERSHOOT_ROOT", "."))  # run from the repository root
 args <- commandArgs(trailingOnly = TRUE)
 in_csv <- if (length(args) >= 1) args[1] else "revised_analysis/data/analysis_fish_corrected.csv"
 label  <- paste0("_", if (length(args) >= 2) args[2] else "corrected")
+first_year <- if (length(args) >= 3) as.integer(args[3]) else -Inf
 out_dir <- "revised_analysis/results"; dir.create(out_dir, showWarnings = FALSE)
 
 # ---------------------------------------------------------------- data ------
 fish <- read_csv(in_csv, show_col_types = FALSE) %>%
+  filter(SpillYear >= first_year) %>%
   mutate(SpillYearFactor = factor(SpillYear),
          Hatchery    = as.integer(`Rear Type Code` == "H"),
          HarvestOpen = as.integer(Harvest_Status == "Open"))
 
-hourly <- read_csv("merged_spill_2000_2024.csv", show_col_types = FALSE,
+# corrected spill file (step 0), except for the run on the original data set
+hourly <- read_csv(if (grepl("corrected", in_csv)) "revised_analysis/data/merged_spill_corrected.csv.gz" else "merged_spill_2000_2024.csv", show_col_types = FALSE,
                    col_select = c(DateTime, `SPILL (KCFS)`, `TEMP AT SENSOR (C)`)) %>%
   rename(spill = `SPILL (KCFS)`, temp = `TEMP AT SENSOR (C)`) %>%
   mutate(DateTime = parse_date_time(DateTime, c("ymd HMS", "ymd")),
@@ -49,7 +54,7 @@ daily <- hourly %>%
             .groups = "drop")
 rm(hourly); invisible(gc())   # RAM: hourly table no longer needed
 
-# Temperature: Wells forebay sensor; gaps filled with gap-filled Rocky Reach
+# Temperature: Wells tailwater sensor (WELW); gaps filled with gap-filled Rocky Reach
 # forebay series from the Entiat temperature analysis (WEL vs RRH R2 = 0.97).
 rrh <- read_csv("Entiat Wild Temperature/rrh_temperature_daily.csv", show_col_types = FALSE) %>%
   select(date, temp_rrh = temp_c)

@@ -58,7 +58,7 @@ The study focused on wild steelhead from the Wenatchee and Entiat River basins d
 
 **Fish Detection Data**: PIT-tag detection records for wild steelhead (Rear Type Code = "W") detected at Wells Dam from 2001–2025 were obtained from the Columbia Basin PIT Tag Information System (PTAGIS). Rearing origin was determined from PTAGIS mark records. Site classifications assigned each detection location to one of three geographic zones relative to Wells Dam: Below (downstream), Above (upstream, non-natal basins), or Wells Dam.
 
-**Spill Data**: Hourly spill discharge measurements (KCFS) at Wells Dam from 2000–2024 were obtained from Columbia River DART (Data Access in Real Time). Seasonal spill metrics were calculated for the fall arrival window (August 1–November 30) and the spring holding period (January 1–March 31).
+**Spill Data**: Hourly spill discharge measurements (KCFS) at Wells Dam from 2000–2024 were obtained from the U.S. Army Corps of Engineers (USACE) water quality database (station WELW). Seasonal spill metrics were calculated for the fall arrival window (August 1–November 30) and the spring holding period (January 1–March 31).
 
 **Harvest Status**: Annual harvest status was compiled from Washington Department of Fish and Wildlife regulations. Harvest was open from 2000–2015 and again in 2024–2025; emergency closures were in effect from 2016–2023. For wild fish, this variable captures year-level harvest season context rather than individual harvest exposure.
 
@@ -432,4 +432,4 @@ WDFW (Washington Department of Fish and Wildlife). 2024. Steelhead management in
 
 *Statistical software: R 4.3.2, brms 2.21 (Stan backend)*
 
-*Data sources: PTAGIS, Columbia River DART, WDFW*
+*Data sources: PTAGIS, USACE, WDFW*

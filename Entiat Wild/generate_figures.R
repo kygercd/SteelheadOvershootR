@@ -236,7 +236,7 @@ pF5b <- group_b_spill %>%
   ggplot(aes(x = FallSpillHours, y = pct, color = Harvest, label = ReturnYear)) +
   geom_text(size = 3) +
   scale_color_manual(values = harvest_colors) +
-  labs(x = "Fall spill hours at Wells (Aug–Nov prior year)",
+  labs(x = "Fall spill hours at Wells (Aug–Nov of return year)",
        y = "Group B Entiat detection rate (%)", color = "Harvest",
        title = "B. Fall spill vs. Group B detection rate by year") +
   theme_ms

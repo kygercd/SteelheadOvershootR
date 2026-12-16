@@ -8,30 +8,22 @@ Wells Dam     Below     Above
   Wenatchee         5    16     3
 Fitting FallTotalSpill 
 Fitting SpringTotalSpill 
-Warning messages:
-1: There were 1 divergent transitions after warmup. See
-https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
-to find out why this is a problem and how to eliminate them. 
-2: Examine the pairs() plot to diagnose sampling problems
- 
-3: There were 1 divergent transitions after warmup. Increasing adapt_delta above 0.95 may help. See http://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup 
      Outcome  Effect    Mean HDI_lo HDI_hi  P_gt0           Window   n max_Rhat
-1 Downstream   Spill -0.1421 -0.491  0.235 0.2182   FallTotalSpill 204        1
-2 Downstream Harvest -0.0698 -0.899  0.785 0.4325   FallTotalSpill 204        1
-3      Above   Spill -0.5110 -1.221  0.162 0.0634   FallTotalSpill 204        1
-4      Above Harvest -0.3161 -1.478  0.858 0.2982   FallTotalSpill 204        1
-5 Downstream   Spill -0.0186 -0.472  0.451 0.4606 SpringTotalSpill 204        1
-6 Downstream Harvest -0.0722 -1.071  0.893 0.4492 SpringTotalSpill 204        1
-7      Above   Spill  0.0393 -0.671  0.702 0.5483 SpringTotalSpill 204        1
-8      Above Harvest -0.1586 -1.447  1.227 0.4006 SpringTotalSpill 204        1
+1 Downstream   Spill -0.1426 -0.490  0.237 0.2136   FallTotalSpill 204        1
+2 Downstream Harvest -0.0698 -0.889  0.741 0.4285   FallTotalSpill 204        1
+3      Above   Spill -0.5179 -1.222  0.182 0.0656   FallTotalSpill 204        1
+4      Above Harvest -0.3123 -1.515  0.819 0.3033   FallTotalSpill 204        1
+5 Downstream   Spill -0.0177 -0.476  0.427 0.4632 SpringTotalSpill 204        1
+6 Downstream Harvest -0.0721 -1.004  0.864 0.4452 SpringTotalSpill 204        1
+7      Above   Spill  0.0783 -0.599  0.712 0.5989 SpringTotalSpill 204        1
+8      Above Harvest -0.1112 -1.383  1.247 0.4338 SpringTotalSpill 204        1
   divergent
 1         0
 2         0
 3         0
 4         0
-5         1
-6         1
-7         1
-8         1
+5         0
+6         0
+7         0
+8         0
 DONE
-exit 0
