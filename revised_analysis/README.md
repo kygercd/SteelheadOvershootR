@@ -23,6 +23,7 @@ Rscript revised_analysis/R/07_temperature_and_count_covariates.R revised_analysi
 Rscript revised_analysis/R/10_manuscript_followup_models.R
 Rscript revised_analysis/R/11_leave_one_year_out.R
 Rscript revised_analysis/R/12_year_effects_and_monthly_spill.R
+Rscript revised_analysis/R/13_study_area_map.R
 ```
 
 Steps 1-3, 5 and 8 run in seconds to a minute. Steps 4, 6, 7 and 9 fit Bayesian
@@ -60,6 +61,7 @@ Spill years before 2010 had little downstream detection capacity (step 8), so
 | 10 | `10_manuscript_followup_models.R` | Manuscript models with corrected spill-day counts, joint fall + spring models, wild-only models with a population term, LOO comparison, year intercepts, and correlations among spill metrics. | `results/manuscript_followup_results.csv`, `results/manuscript_loo_comparison.csv`, `results/manuscript_year_intercepts.csv`, `results/spill_metric_correlations.csv`, `results/spill_metrics_by_year_manuscript.csv` |
 | 11 | `11_leave_one_year_out.R` | Leave-one-year-out cross-validation of the ten models in step 10, with the omitted year's intercept integrated out. | `results/leave_one_year_out_comparison.csv`, `results/leave_one_year_out_by_year.csv` |
 | 12 | `12_year_effects_and_monthly_spill.R` | Year-effects figure and monthly spill table. Needs step 10 output. | `results/year_effects_vs_spill.png`, `results/spill_by_month.csv` |
+| 13 | `13_study_area_map.R` | Study area map (manuscript Figure 1). Data: OpenStreetMap contributors (ODbL; `data/study_area_osm.json.gz`), AWS Terrain Tiles (`data/study_area_elevation.tif`), US Census Bureau state boundaries. | `results/study_area_map.png` |
 
 `sites.R` holds the site and release-site definitions shared by steps 1, 2 and 5.
 
