@@ -1,7 +1,8 @@
-# Step 0. Blank hourly records with shifted columns in the DART spill file.
+# Step 0. Blank hourly records with shifted columns in the USACE spill file.
 # In 210 hourly records from May 2019 to February 2023, forebay elevation is blank, the
 # tailwater field holds the forebay elevation (~780 ft; true tailwater is ~700-725 ft),
-# and the spill field holds total river flow. True spill is unknown, so spill, flow
+# and the spill field holds total river flow. The shift is in the USACE source files
+# (and in DART). True spill is not confirmed, so spill, flow
 # and elevations are set to missing. Temperature and TDG are not affected.
 # Input  : merged_spill_2000_2024.csv (unchanged)
 # Output : revised_analysis/data/merged_spill_corrected.csv.gz

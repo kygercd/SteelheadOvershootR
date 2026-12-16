@@ -38,15 +38,22 @@ R("Fall spill hours at Wells Dam showed a suggestive positive association with G
   "(OR = 1.33; 95% CI: 0.93–1.97; P(β > 0) = 0.938), though the credible interval spans zero.",
   "Neither fall nor spring spill hours at Wells Dam had a credible association with Group B Entiat return probability "
   f"(fall OR = {OR('fall')}; 95% CI: {OR('fall','lo')}–{OR('fall','hi')}; P(β > 0) = {pp('fall')}).",
-  "Model 2 was rerun after two errors were found in the spill data. (1) Hourly DART records with shifted columns had total "
+  "Model 2 was rerun after two errors were found in the spill data. (1) Hourly records with shifted columns had total "
   "river flow in the spill field; this affected 8 fish (return years 2019 and 2021) and had little effect on results. "
   "(2) 17 fish (1 from 2010, 5 from 2024, 11 from 2025) were given the spill of the wrong year. The 2025 fish need spill from "
   "January–March 2026, which is not in our files, so they are left out of Model 2 only. No other model uses spill.")
 # Methods
+R("were obtained from Columbia River DART and supplemented with 2024–2025 data provided by Douglas County PUD.",
+  "were obtained from the U.S. Army Corps of Engineers (USACE) water quality database (stations WELW through 2024 and WEL for 2025; USACE 2026).",
+  "Source correction. The v2 text cited DART and Douglas County PUD. Both spill files are USACE data: spill and flow match the USACE "
+  "files exactly in every month checked (2004–2025).")
 R("(August 1–November 30, assigned to the following return year) and spring holding window (January 1–March 31) for each return year. "
   "All 181 Group B fish had complete spill data.",
   "(August 1–November 30 of the return year) and the following spring holding window (January 1–March 31). "
-  "Hourly records with shifted data columns (210 hours, 2019–2023) were treated as missing. Spill data were complete for "
+  "In 210 hourly records from May 2019 to February 2023, the data columns in the USACE files were shifted and total river flow appeared in "
+  "the spill field. Correct spill values for these hours could not be confirmed, so the records were omitted (treated as missing, not as "
+  "zero spill). In the 64 omitted records within the spill windows, the value that appears to be spill was zero, so omitting them is not "
+  "expected to affect the spill metrics. Spill data were available for "
   f"{n} of the 181 Group B fish. The 11 fish from return year 2025 were excluded from Model 2 because January–March 2026 spill "
   "data were not available.")
 R("Weakly informative priors were used: Normal(0, 1.5) on all fixed effects; Exponential(1) on year SD (Gelman et al. 2008).",
@@ -82,6 +89,9 @@ run = next(fig.iter(W + "r")); run.remove(run.find(W + "t")); run.append(etree.f
 rel = u / "word/_rels/document.xml.rels"
 rel.write_text(rel.read_text(encoding="utf-8").replace("</Relationships>", '<Relationship Id="rIdFig5" Type="http://schemas.openxmlformats.org/'
     'officeDocument/2006/relationships/image" Target="media/figure5.png"/></Relationships>'), encoding="utf-8")
+# References
+rs = d.find("Richins, S. M., and J. R. Skalski. 2018. Steelhead overshoot and fallback rates")
+d.new_para(rs, "USACE (U.S. Army Corps of Engineers). 2026. Total dissolved gas monitoring data, Wells Dam (stations WEL and WELW). Northwestern Division. https://public.crohms.org/ftppub/water_quality/tdg/", ppr_from=rs)
 # Table 3
 for t in ("spring", "fall"):
     for tr in d.body.iter(W + "tr"):

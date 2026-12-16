@@ -8,7 +8,7 @@
 # origin-specific trend model (B2 in wdfw_spill_windows_and_trend.R).
 #
 # Covariates, by fall year (fall of SpillYear - 1, when overshoot fish arrive):
-#   TempAugSep : mean daily forebay temperature Aug 1 - Sep 30 (Wells sensor,
+#   TempAugSep : mean daily tailwater temperature Aug 1 - Sep 30 (Wells sensor,
 #                gaps filled with the gap-filled Rocky Reach series)
 #   TempMax    : maximum daily mean temperature Jul-Oct (same series)
 #   WellsCount : log of steelhead counted at Wells Dam Jun 1 - Nov 15 (DART

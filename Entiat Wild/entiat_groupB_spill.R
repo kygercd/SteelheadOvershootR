@@ -3,7 +3,7 @@
 # year of its Wells Dam detection (analysis_fish_with_harvest_R.csv) or, if it is not in
 # that file, ReturnYear + 1 (ReturnYear is the calendar year of the fall anchor).
 # Fish with no spill data for the full spill year get NA (return year 2025: spring 2026).
-# Hourly data: step 0 corrected DART file to 2024-12-31, then WellsSpill2024-2025.csv
+# Hourly data: step 0 corrected USACE file to 2024-12-31, then WellsSpill2024-2025.csv (USACE, station WEL)
 # (its single 2026-01-01 00:00 record is dropped so spring 2026 is missing, not zero).
 # Run from "Entiat Wild/".
 add_groupB_spill <- function(group_b) {

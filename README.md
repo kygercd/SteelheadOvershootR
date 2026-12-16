@@ -93,7 +93,7 @@ The harvest closure period (2016-2023) eliminated directed harvest of hatchery s
 
 ### `merged_spill_2000_2024.csv`
 
-Hourly spill, flow and temperature records at Wells Dam (DART station WELW, 2000-2024). Built from the raw DART files by `R/original/01_build_merged_spill.R`.
+Hourly spill, flow and temperature records at Wells Dam (U.S. Army Corps of Engineers (USACE) station WELW, 2000-2024; https://public.crohms.org/ftppub/water_quality/tdg/). Built from the raw USACE files by `R/original/01_build_merged_spill.R`.
 
 | Column | Description |
 |--------|-------------|
@@ -164,7 +164,7 @@ overshoot and non-overshoot fish, and refits the wild-fish multinomial model.
 
 ### Raw data
 
-`data/raw/original/` and `data/raw/revised/` hold the PTAGIS and DART source files
+`data/raw/original/` and `data/raw/revised/` hold the PTAGIS, USACE (spill) and DART (fish count) source files
 (gzipped; R reads them directly). PTAGIS Advanced Reporting queries:
 `SteelheadOvershoots2000-2025` (release subbasin Wenatchee or Entiat, tags detected
 at Wells Dam), `Overshoot Steel Interrogation Summary` (steelhead, release subbasin

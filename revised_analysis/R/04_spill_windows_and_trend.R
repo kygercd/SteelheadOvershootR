@@ -54,7 +54,7 @@ daily <- hourly %>%
             .groups = "drop")
 rm(hourly); invisible(gc())   # RAM: hourly table no longer needed
 
-# Temperature: Wells forebay sensor; gaps filled with gap-filled Rocky Reach
+# Temperature: Wells tailwater sensor (WELW); gaps filled with gap-filled Rocky Reach
 # forebay series from the Entiat temperature analysis (WEL vs RRH R2 = 0.97).
 rrh <- read_csv("Entiat Wild Temperature/rrh_temperature_daily.csv", show_col_types = FALSE) %>%
   select(date, temp_rrh = temp_c)

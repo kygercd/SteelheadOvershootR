@@ -1,5 +1,5 @@
 # Build merged_spill_2000_2024.csv: hourly Wells Dam spill, flow and temperature
-# (DART, station WELW), 2000-01-01 to 2024-12-31.
+# (USACE, station WELW), 2000-01-01 to 2024-12-31.
 # R port of the spill-merge step of full_analysis_2000_2024.py (January 2026).
 #
 # Inputs : data/raw/original/WellsSpill1999-2009.csv.gz, WellsSpill1998-2025.csv.gz
